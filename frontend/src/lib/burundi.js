@@ -1,0 +1,21 @@
+/** Les 18 provinces du Burundi, découpage antérieur à la réforme de 2025 (5 provinces). */
+export const PROVINCES = [
+  { id: 'Bubanza', latitude: -3.08535, longitude: 29.3573 },
+  { id: 'Bujumbura Mairie', latitude: -3.37972, longitude: 29.365 },
+  { id: 'Bujumbura Rural', latitude: -3.49889, longitude: 29.3968 },
+  { id: 'Bururi', latitude: -3.94454, longitude: 29.6186 },
+  { id: 'Cankuzo', latitude: -3.2171, longitude: 30.551 },
+  { id: 'Cibitoke', latitude: -2.88775, longitude: 29.1244 },
+  { id: 'Gitega', latitude: -3.4262, longitude: 29.933 },
+  { id: 'Karusi', latitude: -3.10365, longitude: 30.1558 },
+  { id: 'Kayanza', latitude: -2.91792, longitude: 29.622 },
+  { id: 'Kirundo', latitude: -2.58742, longitude: 30.0944 },
+  { id: 'Makamba', latitude: -4.13431, longitude: 29.803 },
+  { id: 'Muramvya', latitude: -3.26922, longitude: 29.6156 },
+  { id: 'Muyinga', latitude: -2.84414, longitude: 30.3418 },
+  { id: 'Mwaro', latitude: -3.51027, longitude: 29.7041 },
+  { id: 'Ngozi', latitude: -2.91054, longitude: 29.8263 },
+  { id: 'Rumonge', latitude: -3.97607, longitude: 29.4363 },
+  { id: 'Rutana', latitude: -3.92786, longitude: 29.9891 },
+  { id: 'Ruyigi', latitude: -3.47102, longitude: 30.2463 },
+];

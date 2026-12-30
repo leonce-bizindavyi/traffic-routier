@@ -1,0 +1,14 @@
+PREFIX tr: <https://example.org/traffic#>
+PREFIX sosa: <http://www.w3.org/ns/sosa/>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+# Où le modèle se trompe-t-il le plus à +30 min ? (prédictions contre graphe de vérification)
+SELECT ?capteur ?predite ?reelle (ABS(?predite - ?reelle) AS ?erreur) WHERE {
+    GRAPH <https://example.org/traffic/graph/predictions> {
+        ?p tr:forSensor ?s ; tr:horizonMinutes 30 ; tr:targetTime ?t ; tr:predictedSpeed ?predite .
+    }
+    GRAPH <https://example.org/traffic/graph/verification> {
+        ?o sosa:madeBySensor ?s ; sosa:resultTime ?t ; sosa:hasSimpleResult ?reelle .
+    }
+    ?s tr:sensorId ?capteur .
+} ORDER BY DESC(?erreur) LIMIT 20

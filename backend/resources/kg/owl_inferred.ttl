@@ -1,0 +1,2731 @@
+@prefix sosa: <http://www.w3.org/ns/sosa/> .
+@prefix tr: <https://example.org/traffic#> .
+
+<https://example.org/traffic/id/sensor/716939> a sosa:Sensor .
+
+<https://example.org/traffic/id/sensor/716942> a sosa:Sensor .
+
+<https://example.org/traffic/id/sensor/717804> a sosa:Sensor .
+
+<https://example.org/traffic/id/sensor/717816> a sosa:Sensor .
+
+<https://example.org/traffic/id/sensor/718045> a sosa:Sensor .
+
+<https://example.org/traffic/id/sensor/718089> a sosa:Sensor .
+
+<https://example.org/traffic/id/sensor/759772> a sosa:Sensor .
+
+<https://example.org/traffic/id/sensor/760650> a sosa:Sensor .
+
+<https://example.org/traffic/id/sensor/763995> a sosa:Sensor .
+
+<https://example.org/traffic/id/sensor/765604> a sosa:Sensor .
+
+<https://example.org/traffic/id/sensor/767610> a sosa:Sensor .
+
+<https://example.org/traffic/id/sensor/767750> a sosa:Sensor .
+
+<https://example.org/traffic/id/sensor/767751> a sosa:Sensor .
+
+<https://example.org/traffic/id/sensor/769403> a sosa:Sensor .
+
+<https://example.org/traffic/id/sensor/769806> a sosa:Sensor .
+
+<https://example.org/traffic/id/sensor/769847> a sosa:Sensor .
+
+<https://example.org/traffic/id/sensor/772168> a sosa:Sensor .
+
+<https://example.org/traffic/id/sensor/773012> a sosa:Sensor .
+
+<https://example.org/traffic/id/sensor/773023> a sosa:Sensor .
+
+<https://example.org/traffic/id/sensor/773024> a sosa:Sensor .
+
+<https://example.org/traffic/id/sensor/773062> a sosa:Sensor .
+
+<https://example.org/traffic/id/sensor/716328> a sosa:Sensor ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/764853> .
+
+<https://example.org/traffic/id/sensor/716956> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716951> .
+
+<https://example.org/traffic/id/sensor/716958> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716960> .
+
+<https://example.org/traffic/id/sensor/717446> a sosa:Sensor ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/716331> .
+
+<https://example.org/traffic/id/sensor/717480> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/769372> .
+
+<https://example.org/traffic/id/sensor/717481> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/769388> .
+
+<https://example.org/traffic/id/sensor/717570> a sosa:Sensor ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/773880> .
+
+<https://example.org/traffic/id/sensor/759591> a sosa:Sensor ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/759602> .
+
+<https://example.org/traffic/id/sensor/759602> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/759591> .
+
+<https://example.org/traffic/id/sensor/764120> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/764106> .
+
+<https://example.org/traffic/id/sensor/764424> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/764106> .
+
+<https://example.org/traffic/id/sensor/764853> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716328> .
+
+<https://example.org/traffic/id/sensor/769372> a sosa:Sensor ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717480> .
+
+<https://example.org/traffic/id/sensor/769388> a sosa:Sensor ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717481> .
+
+<https://example.org/traffic/id/sensor/769941> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/769953> .
+
+<https://example.org/traffic/id/sensor/769953> a sosa:Sensor ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/769941> .
+
+<https://example.org/traffic/id/sensor/771667> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/772513> .
+
+<https://example.org/traffic/id/sensor/772513> a sosa:Sensor ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/771667> .
+
+<https://example.org/traffic/id/sensor/773880> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717570> .
+
+<https://example.org/traffic/id/sensor/716571> a sosa:Sensor ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717608>,
+        <https://example.org/traffic/id/sensor/764101> .
+
+<https://example.org/traffic/id/sensor/716968> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/761599>,
+        <https://example.org/traffic/id/sensor/761604> .
+
+<https://example.org/traffic/id/sensor/717610> a sosa:Sensor ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717608>,
+        <https://example.org/traffic/id/sensor/764101> .
+
+<https://example.org/traffic/id/sensor/761604> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/761599> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/716968> .
+
+<https://example.org/traffic/id/sensor/764106> a sosa:Sensor ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/764120>,
+        <https://example.org/traffic/id/sensor/764424> .
+
+<https://example.org/traffic/id/sensor/764766> a sosa:Sensor ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717486>,
+        <https://example.org/traffic/id/sensor/769405> .
+
+<https://example.org/traffic/id/sensor/769819> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/767609>,
+        <https://example.org/traffic/id/sensor/769831> .
+
+<https://example.org/traffic/id/sensor/769831> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/767609> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/769819> .
+
+<https://example.org/traffic/id/sensor/769867> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/767609>,
+        <https://example.org/traffic/id/sensor/769926> .
+
+<https://example.org/traffic/id/sensor/769926> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/767609> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/769867> .
+
+<https://example.org/traffic/id/sensor/771673> a sosa:Sensor ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/772669>,
+        <https://example.org/traffic/id/sensor/773013> .
+
+<https://example.org/traffic/id/sensor/772669> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/771673> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/773013> .
+
+<https://example.org/traffic/id/sensor/716339> a sosa:Sensor ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/716331>,
+        <https://example.org/traffic/id/sensor/717450>,
+        <https://example.org/traffic/id/sensor/717453> .
+
+<https://example.org/traffic/id/sensor/716941> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716949>,
+        <https://example.org/traffic/id/sensor/716955>,
+        <https://example.org/traffic/id/sensor/716960> .
+
+<https://example.org/traffic/id/sensor/716943> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716949>,
+        <https://example.org/traffic/id/sensor/716955>,
+        <https://example.org/traffic/id/sensor/716960> .
+
+<https://example.org/traffic/id/sensor/717450> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716339>,
+        <https://example.org/traffic/id/sensor/717453> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/716331> .
+
+<https://example.org/traffic/id/sensor/717453> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716339> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/716331>,
+        <https://example.org/traffic/id/sensor/717450> .
+
+<https://example.org/traffic/id/sensor/717488> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717489>,
+        <https://example.org/traffic/id/sensor/717490>,
+        <https://example.org/traffic/id/sensor/768066> .
+
+<https://example.org/traffic/id/sensor/717489> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717490>,
+        <https://example.org/traffic/id/sensor/768066> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717488> .
+
+<https://example.org/traffic/id/sensor/717493> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717495>,
+        <https://example.org/traffic/id/sensor/769345>,
+        <https://example.org/traffic/id/sensor/769358> .
+
+<https://example.org/traffic/id/sensor/717495> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/769358> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717493>,
+        <https://example.org/traffic/id/sensor/769345> .
+
+<https://example.org/traffic/id/sensor/717504> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717508>,
+        <https://example.org/traffic/id/sensor/772151>,
+        <https://example.org/traffic/id/sensor/772597> .
+
+<https://example.org/traffic/id/sensor/717608> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716571>,
+        <https://example.org/traffic/id/sensor/717610> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/764101> .
+
+<https://example.org/traffic/id/sensor/717823> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717818>,
+        <https://example.org/traffic/id/sensor/717819>,
+        <https://example.org/traffic/id/sensor/767351> .
+
+<https://example.org/traffic/id/sensor/717825> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717818>,
+        <https://example.org/traffic/id/sensor/717819>,
+        <https://example.org/traffic/id/sensor/767351> .
+
+<https://example.org/traffic/id/sensor/764101> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716571>,
+        <https://example.org/traffic/id/sensor/717608>,
+        <https://example.org/traffic/id/sensor/717610> .
+
+<https://example.org/traffic/id/sensor/769345> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717495>,
+        <https://example.org/traffic/id/sensor/769358> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717493> .
+
+<https://example.org/traffic/id/sensor/769358> a sosa:Sensor ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717493>,
+        <https://example.org/traffic/id/sensor/717495>,
+        <https://example.org/traffic/id/sensor/769345> .
+
+<https://example.org/traffic/id/sensor/716331> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716339>,
+        <https://example.org/traffic/id/sensor/717446>,
+        <https://example.org/traffic/id/sensor/717450>,
+        <https://example.org/traffic/id/sensor/717453> .
+
+<https://example.org/traffic/id/sensor/716949> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716955>,
+        <https://example.org/traffic/id/sensor/716960> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/716941>,
+        <https://example.org/traffic/id/sensor/716943> .
+
+<https://example.org/traffic/id/sensor/717486> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717490>,
+        <https://example.org/traffic/id/sensor/764766>,
+        <https://example.org/traffic/id/sensor/768066> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/769405> .
+
+<https://example.org/traffic/id/sensor/717818> a sosa:Sensor ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717819>,
+        <https://example.org/traffic/id/sensor/717823>,
+        <https://example.org/traffic/id/sensor/717825>,
+        <https://example.org/traffic/id/sensor/767351> .
+
+<https://example.org/traffic/id/sensor/717819> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717818>,
+        <https://example.org/traffic/id/sensor/767351> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717823>,
+        <https://example.org/traffic/id/sensor/717825> .
+
+<https://example.org/traffic/id/sensor/767351> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717818> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717819>,
+        <https://example.org/traffic/id/sensor/717823>,
+        <https://example.org/traffic/id/sensor/717825> .
+
+<https://example.org/traffic/id/sensor/767471> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/773975>,
+        <https://example.org/traffic/id/sensor/773996>,
+        <https://example.org/traffic/id/sensor/774012> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/767585> .
+
+<https://example.org/traffic/id/sensor/767609> a sosa:Sensor ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/769819>,
+        <https://example.org/traffic/id/sensor/769831>,
+        <https://example.org/traffic/id/sensor/769867>,
+        <https://example.org/traffic/id/sensor/769926> .
+
+<https://example.org/traffic/id/sensor/769405> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717486>,
+        <https://example.org/traffic/id/sensor/717490>,
+        <https://example.org/traffic/id/sensor/764766>,
+        <https://example.org/traffic/id/sensor/768066> .
+
+<https://example.org/traffic/id/sensor/773013> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716955>,
+        <https://example.org/traffic/id/sensor/716960>,
+        <https://example.org/traffic/id/sensor/771673>,
+        <https://example.org/traffic/id/sensor/772669> .
+
+<https://example.org/traffic/id/sensor/716955> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716960> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/716941>,
+        <https://example.org/traffic/id/sensor/716943>,
+        <https://example.org/traffic/id/sensor/716949>,
+        <https://example.org/traffic/id/sensor/773013> .
+
+<https://example.org/traffic/id/sensor/717490> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/768066> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717486>,
+        <https://example.org/traffic/id/sensor/717488>,
+        <https://example.org/traffic/id/sensor/717489>,
+        <https://example.org/traffic/id/sensor/769405> .
+
+<https://example.org/traffic/id/sensor/764760> a sosa:Sensor ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717491>,
+        <https://example.org/traffic/id/sensor/717492>,
+        <https://example.org/traffic/id/sensor/718141>,
+        <https://example.org/traffic/id/sensor/764858>,
+        <https://example.org/traffic/id/sensor/768469> .
+
+<https://example.org/traffic/id/sensor/768066> a sosa:Sensor ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717486>,
+        <https://example.org/traffic/id/sensor/717488>,
+        <https://example.org/traffic/id/sensor/717489>,
+        <https://example.org/traffic/id/sensor/717490>,
+        <https://example.org/traffic/id/sensor/769405> .
+
+<https://example.org/traffic/id/sensor/768469> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717483>,
+        <https://example.org/traffic/id/sensor/764760>,
+        <https://example.org/traffic/id/sensor/765176>,
+        <https://example.org/traffic/id/sensor/769402>,
+        <https://example.org/traffic/id/sensor/769418> .
+
+<https://example.org/traffic/id/sensor/772140> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/772167> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717499>,
+        <https://example.org/traffic/id/sensor/760024>,
+        <https://example.org/traffic/id/sensor/764781>,
+        <https://example.org/traffic/id/sensor/769430> .
+
+<https://example.org/traffic/id/sensor/772167> a sosa:Sensor ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717499>,
+        <https://example.org/traffic/id/sensor/760024>,
+        <https://example.org/traffic/id/sensor/764781>,
+        <https://example.org/traffic/id/sensor/769430>,
+        <https://example.org/traffic/id/sensor/772140> .
+
+<https://example.org/traffic/id/sensor/716960> a sosa:Sensor ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/716941>,
+        <https://example.org/traffic/id/sensor/716943>,
+        <https://example.org/traffic/id/sensor/716949>,
+        <https://example.org/traffic/id/sensor/716955>,
+        <https://example.org/traffic/id/sensor/716958>,
+        <https://example.org/traffic/id/sensor/773013> .
+
+<https://example.org/traffic/id/sensor/717456> a sosa:Sensor ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717459>,
+        <https://example.org/traffic/id/sensor/717460>,
+        <https://example.org/traffic/id/sensor/717463>,
+        <https://example.org/traffic/id/sensor/717465>,
+        <https://example.org/traffic/id/sensor/717469>,
+        <https://example.org/traffic/id/sensor/717473> .
+
+<https://example.org/traffic/id/sensor/717458> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717461>,
+        <https://example.org/traffic/id/sensor/717462>,
+        <https://example.org/traffic/id/sensor/717466>,
+        <https://example.org/traffic/id/sensor/717468>,
+        <https://example.org/traffic/id/sensor/717472>,
+        <https://example.org/traffic/id/sensor/769373> .
+
+<https://example.org/traffic/id/sensor/717461> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717462>,
+        <https://example.org/traffic/id/sensor/717466>,
+        <https://example.org/traffic/id/sensor/717468>,
+        <https://example.org/traffic/id/sensor/717472>,
+        <https://example.org/traffic/id/sensor/769373> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717458> .
+
+<https://example.org/traffic/id/sensor/717462> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717466>,
+        <https://example.org/traffic/id/sensor/717468>,
+        <https://example.org/traffic/id/sensor/717472>,
+        <https://example.org/traffic/id/sensor/769373> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717458>,
+        <https://example.org/traffic/id/sensor/717461> .
+
+<https://example.org/traffic/id/sensor/717466> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717468>,
+        <https://example.org/traffic/id/sensor/717472>,
+        <https://example.org/traffic/id/sensor/769373> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717458>,
+        <https://example.org/traffic/id/sensor/717461>,
+        <https://example.org/traffic/id/sensor/717462> .
+
+<https://example.org/traffic/id/sensor/717468> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717472>,
+        <https://example.org/traffic/id/sensor/769373> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717458>,
+        <https://example.org/traffic/id/sensor/717461>,
+        <https://example.org/traffic/id/sensor/717462>,
+        <https://example.org/traffic/id/sensor/717466> .
+
+<https://example.org/traffic/id/sensor/717472> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/769373> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717458>,
+        <https://example.org/traffic/id/sensor/717461>,
+        <https://example.org/traffic/id/sensor/717462>,
+        <https://example.org/traffic/id/sensor/717466>,
+        <https://example.org/traffic/id/sensor/717468> .
+
+<https://example.org/traffic/id/sensor/717508> a sosa:Sensor ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717499>,
+        <https://example.org/traffic/id/sensor/717504>,
+        <https://example.org/traffic/id/sensor/760024>,
+        <https://example.org/traffic/id/sensor/764781>,
+        <https://example.org/traffic/id/sensor/769430>,
+        <https://example.org/traffic/id/sensor/772151> .
+
+<https://example.org/traffic/id/sensor/717510> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/764794>,
+        <https://example.org/traffic/id/sensor/765099>,
+        <https://example.org/traffic/id/sensor/769431>,
+        <https://example.org/traffic/id/sensor/772178>,
+        <https://example.org/traffic/id/sensor/772596> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717513> .
+
+<https://example.org/traffic/id/sensor/717513> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717510>,
+        <https://example.org/traffic/id/sensor/764794>,
+        <https://example.org/traffic/id/sensor/765099>,
+        <https://example.org/traffic/id/sensor/769431>,
+        <https://example.org/traffic/id/sensor/772178>,
+        <https://example.org/traffic/id/sensor/772596> .
+
+<https://example.org/traffic/id/sensor/769373> a sosa:Sensor ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717458>,
+        <https://example.org/traffic/id/sensor/717461>,
+        <https://example.org/traffic/id/sensor/717462>,
+        <https://example.org/traffic/id/sensor/717466>,
+        <https://example.org/traffic/id/sensor/717468>,
+        <https://example.org/traffic/id/sensor/717472> .
+
+<https://example.org/traffic/id/sensor/772178> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/764794>,
+        <https://example.org/traffic/id/sensor/765099>,
+        <https://example.org/traffic/id/sensor/769431> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717510>,
+        <https://example.org/traffic/id/sensor/717513>,
+        <https://example.org/traffic/id/sensor/772596> .
+
+<https://example.org/traffic/id/sensor/772596> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/764794>,
+        <https://example.org/traffic/id/sensor/765099>,
+        <https://example.org/traffic/id/sensor/769431>,
+        <https://example.org/traffic/id/sensor/772178> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717510>,
+        <https://example.org/traffic/id/sensor/717513> .
+
+<https://example.org/traffic/id/sensor/772597> a sosa:Sensor ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717499>,
+        <https://example.org/traffic/id/sensor/717504>,
+        <https://example.org/traffic/id/sensor/760024>,
+        <https://example.org/traffic/id/sensor/764781>,
+        <https://example.org/traffic/id/sensor/769430>,
+        <https://example.org/traffic/id/sensor/772151> .
+
+<https://example.org/traffic/id/sensor/718090> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717573>,
+        <https://example.org/traffic/id/sensor/760987>,
+        <https://example.org/traffic/id/sensor/761003>,
+        <https://example.org/traffic/id/sensor/773869>,
+        <https://example.org/traffic/id/sensor/773904>,
+        <https://example.org/traffic/id/sensor/773953> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/718379> .
+
+<https://example.org/traffic/id/sensor/764794> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/769431> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717502>,
+        <https://example.org/traffic/id/sensor/717510>,
+        <https://example.org/traffic/id/sensor/717513>,
+        <https://example.org/traffic/id/sensor/765099>,
+        <https://example.org/traffic/id/sensor/772178>,
+        <https://example.org/traffic/id/sensor/772596> .
+
+<https://example.org/traffic/id/sensor/764949> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717483>,
+        <https://example.org/traffic/id/sensor/769402>,
+        <https://example.org/traffic/id/sensor/769418> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717491>,
+        <https://example.org/traffic/id/sensor/717492>,
+        <https://example.org/traffic/id/sensor/718141>,
+        <https://example.org/traffic/id/sensor/764858> .
+
+<https://example.org/traffic/id/sensor/765099> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/764794>,
+        <https://example.org/traffic/id/sensor/769431> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717502>,
+        <https://example.org/traffic/id/sensor/717510>,
+        <https://example.org/traffic/id/sensor/717513>,
+        <https://example.org/traffic/id/sensor/772178>,
+        <https://example.org/traffic/id/sensor/772596> .
+
+<https://example.org/traffic/id/sensor/769431> a sosa:Sensor ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717502>,
+        <https://example.org/traffic/id/sensor/717510>,
+        <https://example.org/traffic/id/sensor/717513>,
+        <https://example.org/traffic/id/sensor/764794>,
+        <https://example.org/traffic/id/sensor/765099>,
+        <https://example.org/traffic/id/sensor/772178>,
+        <https://example.org/traffic/id/sensor/772596> .
+
+<https://example.org/traffic/id/sensor/772151> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717508>,
+        <https://example.org/traffic/id/sensor/772597> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717499>,
+        <https://example.org/traffic/id/sensor/717504>,
+        <https://example.org/traffic/id/sensor/760024>,
+        <https://example.org/traffic/id/sensor/764781>,
+        <https://example.org/traffic/id/sensor/769430> .
+
+<https://example.org/traffic/id/sensor/765176> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717483>,
+        <https://example.org/traffic/id/sensor/769402>,
+        <https://example.org/traffic/id/sensor/769418> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717491>,
+        <https://example.org/traffic/id/sensor/717492>,
+        <https://example.org/traffic/id/sensor/718141>,
+        <https://example.org/traffic/id/sensor/764858>,
+        <https://example.org/traffic/id/sensor/768469> .
+
+<https://example.org/traffic/id/sensor/717483> a sosa:Sensor ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717491>,
+        <https://example.org/traffic/id/sensor/717492>,
+        <https://example.org/traffic/id/sensor/718141>,
+        <https://example.org/traffic/id/sensor/764858>,
+        <https://example.org/traffic/id/sensor/764949>,
+        <https://example.org/traffic/id/sensor/765176>,
+        <https://example.org/traffic/id/sensor/768469>,
+        <https://example.org/traffic/id/sensor/769402>,
+        <https://example.org/traffic/id/sensor/769418> .
+
+<https://example.org/traffic/id/sensor/717491> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717483>,
+        <https://example.org/traffic/id/sensor/764760>,
+        <https://example.org/traffic/id/sensor/764949>,
+        <https://example.org/traffic/id/sensor/765176>,
+        <https://example.org/traffic/id/sensor/769402>,
+        <https://example.org/traffic/id/sensor/769418> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717492>,
+        <https://example.org/traffic/id/sensor/718141>,
+        <https://example.org/traffic/id/sensor/764858> .
+
+<https://example.org/traffic/id/sensor/717571> a sosa:Sensor ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717492>,
+        <https://example.org/traffic/id/sensor/717497>,
+        <https://example.org/traffic/id/sensor/717498>,
+        <https://example.org/traffic/id/sensor/769346>,
+        <https://example.org/traffic/id/sensor/769359>,
+        <https://example.org/traffic/id/sensor/769443>,
+        <https://example.org/traffic/id/sensor/769444>,
+        <https://example.org/traffic/id/sensor/769467>,
+        <https://example.org/traffic/id/sensor/773939> .
+
+<https://example.org/traffic/id/sensor/718141> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717483>,
+        <https://example.org/traffic/id/sensor/717491>,
+        <https://example.org/traffic/id/sensor/764760>,
+        <https://example.org/traffic/id/sensor/764949>,
+        <https://example.org/traffic/id/sensor/765176>,
+        <https://example.org/traffic/id/sensor/769402>,
+        <https://example.org/traffic/id/sensor/769418> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717492>,
+        <https://example.org/traffic/id/sensor/764858> .
+
+<https://example.org/traffic/id/sensor/764858> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717483>,
+        <https://example.org/traffic/id/sensor/717491>,
+        <https://example.org/traffic/id/sensor/718141>,
+        <https://example.org/traffic/id/sensor/764760>,
+        <https://example.org/traffic/id/sensor/764949>,
+        <https://example.org/traffic/id/sensor/765176>,
+        <https://example.org/traffic/id/sensor/769402>,
+        <https://example.org/traffic/id/sensor/769418> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717492> .
+
+<https://example.org/traffic/id/sensor/769402> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717483> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717491>,
+        <https://example.org/traffic/id/sensor/717492>,
+        <https://example.org/traffic/id/sensor/718141>,
+        <https://example.org/traffic/id/sensor/764858>,
+        <https://example.org/traffic/id/sensor/764949>,
+        <https://example.org/traffic/id/sensor/765176>,
+        <https://example.org/traffic/id/sensor/768469>,
+        <https://example.org/traffic/id/sensor/769418> .
+
+<https://example.org/traffic/id/sensor/769418> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717483>,
+        <https://example.org/traffic/id/sensor/769402> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717491>,
+        <https://example.org/traffic/id/sensor/717492>,
+        <https://example.org/traffic/id/sensor/718141>,
+        <https://example.org/traffic/id/sensor/764858>,
+        <https://example.org/traffic/id/sensor/764949>,
+        <https://example.org/traffic/id/sensor/765176>,
+        <https://example.org/traffic/id/sensor/768469> .
+
+<https://example.org/traffic/id/sensor/717502> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717821>,
+        <https://example.org/traffic/id/sensor/737529>,
+        <https://example.org/traffic/id/sensor/764794>,
+        <https://example.org/traffic/id/sensor/765099>,
+        <https://example.org/traffic/id/sensor/765265>,
+        <https://example.org/traffic/id/sensor/765273>,
+        <https://example.org/traffic/id/sensor/767053>,
+        <https://example.org/traffic/id/sensor/767350>,
+        <https://example.org/traffic/id/sensor/767366>,
+        <https://example.org/traffic/id/sensor/769431> .
+
+<https://example.org/traffic/id/sensor/717595> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716951>,
+        <https://example.org/traffic/id/sensor/716953>,
+        <https://example.org/traffic/id/sensor/718371>,
+        <https://example.org/traffic/id/sensor/767494>,
+        <https://example.org/traffic/id/sensor/767509>,
+        <https://example.org/traffic/id/sensor/767523>,
+        <https://example.org/traffic/id/sensor/767541>,
+        <https://example.org/traffic/id/sensor/767554>,
+        <https://example.org/traffic/id/sensor/773995>,
+        <https://example.org/traffic/id/sensor/774011> .
+
+<https://example.org/traffic/id/sensor/718072> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/718076>,
+        <https://example.org/traffic/id/sensor/767470> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/718064>,
+        <https://example.org/traffic/id/sensor/718066>,
+        <https://example.org/traffic/id/sensor/762329>,
+        <https://example.org/traffic/id/sensor/767454>,
+        <https://example.org/traffic/id/sensor/767495>,
+        <https://example.org/traffic/id/sensor/767542>,
+        <https://example.org/traffic/id/sensor/767572>,
+        <https://example.org/traffic/id/sensor/767621> .
+
+<https://example.org/traffic/id/sensor/718379> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717573>,
+        <https://example.org/traffic/id/sensor/718090>,
+        <https://example.org/traffic/id/sensor/718204>,
+        <https://example.org/traffic/id/sensor/760987>,
+        <https://example.org/traffic/id/sensor/761003>,
+        <https://example.org/traffic/id/sensor/773869>,
+        <https://example.org/traffic/id/sensor/773904>,
+        <https://example.org/traffic/id/sensor/773916>,
+        <https://example.org/traffic/id/sensor/773927>,
+        <https://example.org/traffic/id/sensor/773953> .
+
+<https://example.org/traffic/id/sensor/773995> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716951>,
+        <https://example.org/traffic/id/sensor/716953>,
+        <https://example.org/traffic/id/sensor/718371>,
+        <https://example.org/traffic/id/sensor/767494>,
+        <https://example.org/traffic/id/sensor/767509>,
+        <https://example.org/traffic/id/sensor/767523>,
+        <https://example.org/traffic/id/sensor/767541>,
+        <https://example.org/traffic/id/sensor/767554> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717595>,
+        <https://example.org/traffic/id/sensor/774011> .
+
+<https://example.org/traffic/id/sensor/773996> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/774012> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/718064>,
+        <https://example.org/traffic/id/sensor/718066>,
+        <https://example.org/traffic/id/sensor/762329>,
+        <https://example.org/traffic/id/sensor/767471>,
+        <https://example.org/traffic/id/sensor/767495>,
+        <https://example.org/traffic/id/sensor/767542>,
+        <https://example.org/traffic/id/sensor/767572>,
+        <https://example.org/traffic/id/sensor/767585>,
+        <https://example.org/traffic/id/sensor/767621> .
+
+<https://example.org/traffic/id/sensor/774011> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716951>,
+        <https://example.org/traffic/id/sensor/716953>,
+        <https://example.org/traffic/id/sensor/718371>,
+        <https://example.org/traffic/id/sensor/767494>,
+        <https://example.org/traffic/id/sensor/767509>,
+        <https://example.org/traffic/id/sensor/767523>,
+        <https://example.org/traffic/id/sensor/767541>,
+        <https://example.org/traffic/id/sensor/767554>,
+        <https://example.org/traffic/id/sensor/773995> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717595> .
+
+<https://example.org/traffic/id/sensor/774012> a sosa:Sensor ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/718064>,
+        <https://example.org/traffic/id/sensor/718066>,
+        <https://example.org/traffic/id/sensor/762329>,
+        <https://example.org/traffic/id/sensor/767471>,
+        <https://example.org/traffic/id/sensor/767495>,
+        <https://example.org/traffic/id/sensor/767542>,
+        <https://example.org/traffic/id/sensor/767572>,
+        <https://example.org/traffic/id/sensor/767585>,
+        <https://example.org/traffic/id/sensor/767621>,
+        <https://example.org/traffic/id/sensor/773996> .
+
+<https://example.org/traffic/id/sensor/716337> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717445>,
+        <https://example.org/traffic/id/sensor/717447>,
+        <https://example.org/traffic/id/sensor/717452>,
+        <https://example.org/traffic/id/sensor/765182> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717459>,
+        <https://example.org/traffic/id/sensor/717460>,
+        <https://example.org/traffic/id/sensor/717463>,
+        <https://example.org/traffic/id/sensor/717465>,
+        <https://example.org/traffic/id/sensor/717469>,
+        <https://example.org/traffic/id/sensor/717473>,
+        <https://example.org/traffic/id/sensor/765164> .
+
+<https://example.org/traffic/id/sensor/717445> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/765182> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/716337>,
+        <https://example.org/traffic/id/sensor/717447>,
+        <https://example.org/traffic/id/sensor/717452>,
+        <https://example.org/traffic/id/sensor/717459>,
+        <https://example.org/traffic/id/sensor/717460>,
+        <https://example.org/traffic/id/sensor/717463>,
+        <https://example.org/traffic/id/sensor/717465>,
+        <https://example.org/traffic/id/sensor/717469>,
+        <https://example.org/traffic/id/sensor/717473>,
+        <https://example.org/traffic/id/sensor/765164> .
+
+<https://example.org/traffic/id/sensor/717447> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717445>,
+        <https://example.org/traffic/id/sensor/765182> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/716337>,
+        <https://example.org/traffic/id/sensor/717452>,
+        <https://example.org/traffic/id/sensor/717459>,
+        <https://example.org/traffic/id/sensor/717460>,
+        <https://example.org/traffic/id/sensor/717463>,
+        <https://example.org/traffic/id/sensor/717465>,
+        <https://example.org/traffic/id/sensor/717469>,
+        <https://example.org/traffic/id/sensor/717473>,
+        <https://example.org/traffic/id/sensor/765164> .
+
+<https://example.org/traffic/id/sensor/717452> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717445>,
+        <https://example.org/traffic/id/sensor/717447>,
+        <https://example.org/traffic/id/sensor/765182> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/716337>,
+        <https://example.org/traffic/id/sensor/717459>,
+        <https://example.org/traffic/id/sensor/717460>,
+        <https://example.org/traffic/id/sensor/717463>,
+        <https://example.org/traffic/id/sensor/717465>,
+        <https://example.org/traffic/id/sensor/717469>,
+        <https://example.org/traffic/id/sensor/717473>,
+        <https://example.org/traffic/id/sensor/765164> .
+
+<https://example.org/traffic/id/sensor/765164> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716337>,
+        <https://example.org/traffic/id/sensor/717445>,
+        <https://example.org/traffic/id/sensor/717447>,
+        <https://example.org/traffic/id/sensor/717452>,
+        <https://example.org/traffic/id/sensor/765182> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717459>,
+        <https://example.org/traffic/id/sensor/717460>,
+        <https://example.org/traffic/id/sensor/717463>,
+        <https://example.org/traffic/id/sensor/717465>,
+        <https://example.org/traffic/id/sensor/717469>,
+        <https://example.org/traffic/id/sensor/717473> .
+
+<https://example.org/traffic/id/sensor/765171> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717821>,
+        <https://example.org/traffic/id/sensor/737529>,
+        <https://example.org/traffic/id/sensor/765265>,
+        <https://example.org/traffic/id/sensor/765273>,
+        <https://example.org/traffic/id/sensor/767053>,
+        <https://example.org/traffic/id/sensor/767350>,
+        <https://example.org/traffic/id/sensor/767366> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717499>,
+        <https://example.org/traffic/id/sensor/760024>,
+        <https://example.org/traffic/id/sensor/764781>,
+        <https://example.org/traffic/id/sensor/769430> .
+
+<https://example.org/traffic/id/sensor/765182> a sosa:Sensor ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/716337>,
+        <https://example.org/traffic/id/sensor/717445>,
+        <https://example.org/traffic/id/sensor/717447>,
+        <https://example.org/traffic/id/sensor/717452>,
+        <https://example.org/traffic/id/sensor/717459>,
+        <https://example.org/traffic/id/sensor/717460>,
+        <https://example.org/traffic/id/sensor/717463>,
+        <https://example.org/traffic/id/sensor/717465>,
+        <https://example.org/traffic/id/sensor/717469>,
+        <https://example.org/traffic/id/sensor/717473>,
+        <https://example.org/traffic/id/sensor/765164> .
+
+<https://example.org/traffic/id/sensor/767454> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/718072>,
+        <https://example.org/traffic/id/sensor/718076>,
+        <https://example.org/traffic/id/sensor/767470>,
+        <https://example.org/traffic/id/sensor/773975> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/718064>,
+        <https://example.org/traffic/id/sensor/718066>,
+        <https://example.org/traffic/id/sensor/762329>,
+        <https://example.org/traffic/id/sensor/767495>,
+        <https://example.org/traffic/id/sensor/767542>,
+        <https://example.org/traffic/id/sensor/767572>,
+        <https://example.org/traffic/id/sensor/767621> .
+
+<https://example.org/traffic/id/sensor/767470> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/718076> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/718064>,
+        <https://example.org/traffic/id/sensor/718066>,
+        <https://example.org/traffic/id/sensor/718072>,
+        <https://example.org/traffic/id/sensor/762329>,
+        <https://example.org/traffic/id/sensor/767454>,
+        <https://example.org/traffic/id/sensor/767495>,
+        <https://example.org/traffic/id/sensor/767542>,
+        <https://example.org/traffic/id/sensor/767572>,
+        <https://example.org/traffic/id/sensor/767621>,
+        <https://example.org/traffic/id/sensor/773974> .
+
+<https://example.org/traffic/id/sensor/717459> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716337>,
+        <https://example.org/traffic/id/sensor/717445>,
+        <https://example.org/traffic/id/sensor/717447>,
+        <https://example.org/traffic/id/sensor/717452>,
+        <https://example.org/traffic/id/sensor/717456>,
+        <https://example.org/traffic/id/sensor/765164>,
+        <https://example.org/traffic/id/sensor/765182> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717460>,
+        <https://example.org/traffic/id/sensor/717463>,
+        <https://example.org/traffic/id/sensor/717465>,
+        <https://example.org/traffic/id/sensor/717469>,
+        <https://example.org/traffic/id/sensor/717473> .
+
+<https://example.org/traffic/id/sensor/717460> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716337>,
+        <https://example.org/traffic/id/sensor/717445>,
+        <https://example.org/traffic/id/sensor/717447>,
+        <https://example.org/traffic/id/sensor/717452>,
+        <https://example.org/traffic/id/sensor/717456>,
+        <https://example.org/traffic/id/sensor/717459>,
+        <https://example.org/traffic/id/sensor/765164>,
+        <https://example.org/traffic/id/sensor/765182> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717463>,
+        <https://example.org/traffic/id/sensor/717465>,
+        <https://example.org/traffic/id/sensor/717469>,
+        <https://example.org/traffic/id/sensor/717473> .
+
+<https://example.org/traffic/id/sensor/717463> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716337>,
+        <https://example.org/traffic/id/sensor/717445>,
+        <https://example.org/traffic/id/sensor/717447>,
+        <https://example.org/traffic/id/sensor/717452>,
+        <https://example.org/traffic/id/sensor/717456>,
+        <https://example.org/traffic/id/sensor/717459>,
+        <https://example.org/traffic/id/sensor/717460>,
+        <https://example.org/traffic/id/sensor/765164>,
+        <https://example.org/traffic/id/sensor/765182> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717465>,
+        <https://example.org/traffic/id/sensor/717469>,
+        <https://example.org/traffic/id/sensor/717473> .
+
+<https://example.org/traffic/id/sensor/717465> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716337>,
+        <https://example.org/traffic/id/sensor/717445>,
+        <https://example.org/traffic/id/sensor/717447>,
+        <https://example.org/traffic/id/sensor/717452>,
+        <https://example.org/traffic/id/sensor/717456>,
+        <https://example.org/traffic/id/sensor/717459>,
+        <https://example.org/traffic/id/sensor/717460>,
+        <https://example.org/traffic/id/sensor/717463>,
+        <https://example.org/traffic/id/sensor/765164>,
+        <https://example.org/traffic/id/sensor/765182> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717469>,
+        <https://example.org/traffic/id/sensor/717473> .
+
+<https://example.org/traffic/id/sensor/717469> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716337>,
+        <https://example.org/traffic/id/sensor/717445>,
+        <https://example.org/traffic/id/sensor/717447>,
+        <https://example.org/traffic/id/sensor/717452>,
+        <https://example.org/traffic/id/sensor/717456>,
+        <https://example.org/traffic/id/sensor/717459>,
+        <https://example.org/traffic/id/sensor/717460>,
+        <https://example.org/traffic/id/sensor/717463>,
+        <https://example.org/traffic/id/sensor/717465>,
+        <https://example.org/traffic/id/sensor/765164>,
+        <https://example.org/traffic/id/sensor/765182> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717473> .
+
+<https://example.org/traffic/id/sensor/717473> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716337>,
+        <https://example.org/traffic/id/sensor/717445>,
+        <https://example.org/traffic/id/sensor/717447>,
+        <https://example.org/traffic/id/sensor/717452>,
+        <https://example.org/traffic/id/sensor/717456>,
+        <https://example.org/traffic/id/sensor/717459>,
+        <https://example.org/traffic/id/sensor/717460>,
+        <https://example.org/traffic/id/sensor/717463>,
+        <https://example.org/traffic/id/sensor/717465>,
+        <https://example.org/traffic/id/sensor/717469>,
+        <https://example.org/traffic/id/sensor/765164>,
+        <https://example.org/traffic/id/sensor/765182> .
+
+<https://example.org/traffic/id/sensor/717821> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/737529>,
+        <https://example.org/traffic/id/sensor/767366> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717499>,
+        <https://example.org/traffic/id/sensor/717502>,
+        <https://example.org/traffic/id/sensor/760024>,
+        <https://example.org/traffic/id/sensor/764781>,
+        <https://example.org/traffic/id/sensor/765171>,
+        <https://example.org/traffic/id/sensor/765265>,
+        <https://example.org/traffic/id/sensor/765273>,
+        <https://example.org/traffic/id/sensor/767053>,
+        <https://example.org/traffic/id/sensor/767350>,
+        <https://example.org/traffic/id/sensor/769430> .
+
+<https://example.org/traffic/id/sensor/737529> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/767366> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717499>,
+        <https://example.org/traffic/id/sensor/717502>,
+        <https://example.org/traffic/id/sensor/717821>,
+        <https://example.org/traffic/id/sensor/760024>,
+        <https://example.org/traffic/id/sensor/764781>,
+        <https://example.org/traffic/id/sensor/765171>,
+        <https://example.org/traffic/id/sensor/765265>,
+        <https://example.org/traffic/id/sensor/765273>,
+        <https://example.org/traffic/id/sensor/767053>,
+        <https://example.org/traffic/id/sensor/767350>,
+        <https://example.org/traffic/id/sensor/769430> .
+
+<https://example.org/traffic/id/sensor/765265> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717821>,
+        <https://example.org/traffic/id/sensor/737529>,
+        <https://example.org/traffic/id/sensor/765273>,
+        <https://example.org/traffic/id/sensor/767366> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717499>,
+        <https://example.org/traffic/id/sensor/717502>,
+        <https://example.org/traffic/id/sensor/760024>,
+        <https://example.org/traffic/id/sensor/764781>,
+        <https://example.org/traffic/id/sensor/765171>,
+        <https://example.org/traffic/id/sensor/767053>,
+        <https://example.org/traffic/id/sensor/767350>,
+        <https://example.org/traffic/id/sensor/769430> .
+
+<https://example.org/traffic/id/sensor/765273> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717821>,
+        <https://example.org/traffic/id/sensor/737529>,
+        <https://example.org/traffic/id/sensor/767366> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717499>,
+        <https://example.org/traffic/id/sensor/717502>,
+        <https://example.org/traffic/id/sensor/760024>,
+        <https://example.org/traffic/id/sensor/764781>,
+        <https://example.org/traffic/id/sensor/765171>,
+        <https://example.org/traffic/id/sensor/765265>,
+        <https://example.org/traffic/id/sensor/767053>,
+        <https://example.org/traffic/id/sensor/767350>,
+        <https://example.org/traffic/id/sensor/769430> .
+
+<https://example.org/traffic/id/sensor/767053> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717821>,
+        <https://example.org/traffic/id/sensor/737529>,
+        <https://example.org/traffic/id/sensor/765265>,
+        <https://example.org/traffic/id/sensor/765273>,
+        <https://example.org/traffic/id/sensor/767350>,
+        <https://example.org/traffic/id/sensor/767366> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717499>,
+        <https://example.org/traffic/id/sensor/717502>,
+        <https://example.org/traffic/id/sensor/760024>,
+        <https://example.org/traffic/id/sensor/764781>,
+        <https://example.org/traffic/id/sensor/765171>,
+        <https://example.org/traffic/id/sensor/769430> .
+
+<https://example.org/traffic/id/sensor/767350> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717821>,
+        <https://example.org/traffic/id/sensor/737529>,
+        <https://example.org/traffic/id/sensor/765265>,
+        <https://example.org/traffic/id/sensor/765273>,
+        <https://example.org/traffic/id/sensor/767366> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717499>,
+        <https://example.org/traffic/id/sensor/717502>,
+        <https://example.org/traffic/id/sensor/760024>,
+        <https://example.org/traffic/id/sensor/764781>,
+        <https://example.org/traffic/id/sensor/765171>,
+        <https://example.org/traffic/id/sensor/767053>,
+        <https://example.org/traffic/id/sensor/769430> .
+
+<https://example.org/traffic/id/sensor/767366> a sosa:Sensor ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717499>,
+        <https://example.org/traffic/id/sensor/717502>,
+        <https://example.org/traffic/id/sensor/717821>,
+        <https://example.org/traffic/id/sensor/737529>,
+        <https://example.org/traffic/id/sensor/760024>,
+        <https://example.org/traffic/id/sensor/764781>,
+        <https://example.org/traffic/id/sensor/765171>,
+        <https://example.org/traffic/id/sensor/765265>,
+        <https://example.org/traffic/id/sensor/765273>,
+        <https://example.org/traffic/id/sensor/767053>,
+        <https://example.org/traffic/id/sensor/767350>,
+        <https://example.org/traffic/id/sensor/769430> .
+
+<https://example.org/traffic/id/sensor/718064> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/718066>,
+        <https://example.org/traffic/id/sensor/718072>,
+        <https://example.org/traffic/id/sensor/718076>,
+        <https://example.org/traffic/id/sensor/762329>,
+        <https://example.org/traffic/id/sensor/767454>,
+        <https://example.org/traffic/id/sensor/767470>,
+        <https://example.org/traffic/id/sensor/767542>,
+        <https://example.org/traffic/id/sensor/767572>,
+        <https://example.org/traffic/id/sensor/767621>,
+        <https://example.org/traffic/id/sensor/773975>,
+        <https://example.org/traffic/id/sensor/773996>,
+        <https://example.org/traffic/id/sensor/774012> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/767495> .
+
+<https://example.org/traffic/id/sensor/718066> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/718072>,
+        <https://example.org/traffic/id/sensor/718076>,
+        <https://example.org/traffic/id/sensor/762329>,
+        <https://example.org/traffic/id/sensor/767454>,
+        <https://example.org/traffic/id/sensor/767470>,
+        <https://example.org/traffic/id/sensor/767572>,
+        <https://example.org/traffic/id/sensor/767621>,
+        <https://example.org/traffic/id/sensor/773975>,
+        <https://example.org/traffic/id/sensor/773996>,
+        <https://example.org/traffic/id/sensor/774012> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/718064>,
+        <https://example.org/traffic/id/sensor/767495>,
+        <https://example.org/traffic/id/sensor/767542> .
+
+<https://example.org/traffic/id/sensor/762329> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/718072>,
+        <https://example.org/traffic/id/sensor/718076>,
+        <https://example.org/traffic/id/sensor/767454>,
+        <https://example.org/traffic/id/sensor/767470>,
+        <https://example.org/traffic/id/sensor/773975>,
+        <https://example.org/traffic/id/sensor/773996>,
+        <https://example.org/traffic/id/sensor/774012> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/718064>,
+        <https://example.org/traffic/id/sensor/718066>,
+        <https://example.org/traffic/id/sensor/767495>,
+        <https://example.org/traffic/id/sensor/767542>,
+        <https://example.org/traffic/id/sensor/767572>,
+        <https://example.org/traffic/id/sensor/767621> .
+
+<https://example.org/traffic/id/sensor/767495> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/718064>,
+        <https://example.org/traffic/id/sensor/718066>,
+        <https://example.org/traffic/id/sensor/718072>,
+        <https://example.org/traffic/id/sensor/718076>,
+        <https://example.org/traffic/id/sensor/762329>,
+        <https://example.org/traffic/id/sensor/767454>,
+        <https://example.org/traffic/id/sensor/767470>,
+        <https://example.org/traffic/id/sensor/767542>,
+        <https://example.org/traffic/id/sensor/767572>,
+        <https://example.org/traffic/id/sensor/767621>,
+        <https://example.org/traffic/id/sensor/773975>,
+        <https://example.org/traffic/id/sensor/773996>,
+        <https://example.org/traffic/id/sensor/774012> .
+
+<https://example.org/traffic/id/sensor/767542> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/718066>,
+        <https://example.org/traffic/id/sensor/718072>,
+        <https://example.org/traffic/id/sensor/718076>,
+        <https://example.org/traffic/id/sensor/762329>,
+        <https://example.org/traffic/id/sensor/767454>,
+        <https://example.org/traffic/id/sensor/767470>,
+        <https://example.org/traffic/id/sensor/767572>,
+        <https://example.org/traffic/id/sensor/767621>,
+        <https://example.org/traffic/id/sensor/773975>,
+        <https://example.org/traffic/id/sensor/773996>,
+        <https://example.org/traffic/id/sensor/774012> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/718064>,
+        <https://example.org/traffic/id/sensor/767495> .
+
+<https://example.org/traffic/id/sensor/767572> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/718072>,
+        <https://example.org/traffic/id/sensor/718076>,
+        <https://example.org/traffic/id/sensor/762329>,
+        <https://example.org/traffic/id/sensor/767454>,
+        <https://example.org/traffic/id/sensor/767470>,
+        <https://example.org/traffic/id/sensor/767621>,
+        <https://example.org/traffic/id/sensor/773975>,
+        <https://example.org/traffic/id/sensor/773996>,
+        <https://example.org/traffic/id/sensor/774012> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/718064>,
+        <https://example.org/traffic/id/sensor/718066>,
+        <https://example.org/traffic/id/sensor/767495>,
+        <https://example.org/traffic/id/sensor/767542> .
+
+<https://example.org/traffic/id/sensor/767621> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/718072>,
+        <https://example.org/traffic/id/sensor/718076>,
+        <https://example.org/traffic/id/sensor/762329>,
+        <https://example.org/traffic/id/sensor/767454>,
+        <https://example.org/traffic/id/sensor/767470>,
+        <https://example.org/traffic/id/sensor/773975>,
+        <https://example.org/traffic/id/sensor/773996>,
+        <https://example.org/traffic/id/sensor/774012> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/718064>,
+        <https://example.org/traffic/id/sensor/718066>,
+        <https://example.org/traffic/id/sensor/767495>,
+        <https://example.org/traffic/id/sensor/767542>,
+        <https://example.org/traffic/id/sensor/767572> .
+
+<https://example.org/traffic/id/sensor/717592> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717573>,
+        <https://example.org/traffic/id/sensor/717578>,
+        <https://example.org/traffic/id/sensor/717580>,
+        <https://example.org/traffic/id/sensor/717583>,
+        <https://example.org/traffic/id/sensor/717585>,
+        <https://example.org/traffic/id/sensor/717587>,
+        <https://example.org/traffic/id/sensor/718204>,
+        <https://example.org/traffic/id/sensor/760987>,
+        <https://example.org/traffic/id/sensor/761003>,
+        <https://example.org/traffic/id/sensor/773869>,
+        <https://example.org/traffic/id/sensor/773904>,
+        <https://example.org/traffic/id/sensor/773916>,
+        <https://example.org/traffic/id/sensor/773927>,
+        <https://example.org/traffic/id/sensor/773953> .
+
+<https://example.org/traffic/id/sensor/717499> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717508>,
+        <https://example.org/traffic/id/sensor/717821>,
+        <https://example.org/traffic/id/sensor/737529>,
+        <https://example.org/traffic/id/sensor/760024>,
+        <https://example.org/traffic/id/sensor/764781>,
+        <https://example.org/traffic/id/sensor/765171>,
+        <https://example.org/traffic/id/sensor/765265>,
+        <https://example.org/traffic/id/sensor/765273>,
+        <https://example.org/traffic/id/sensor/767053>,
+        <https://example.org/traffic/id/sensor/767350>,
+        <https://example.org/traffic/id/sensor/767366>,
+        <https://example.org/traffic/id/sensor/769430>,
+        <https://example.org/traffic/id/sensor/772140>,
+        <https://example.org/traffic/id/sensor/772151>,
+        <https://example.org/traffic/id/sensor/772167>,
+        <https://example.org/traffic/id/sensor/772597> .
+
+<https://example.org/traffic/id/sensor/717578> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717573>,
+        <https://example.org/traffic/id/sensor/718204>,
+        <https://example.org/traffic/id/sensor/760987>,
+        <https://example.org/traffic/id/sensor/761003>,
+        <https://example.org/traffic/id/sensor/773869>,
+        <https://example.org/traffic/id/sensor/773904>,
+        <https://example.org/traffic/id/sensor/773916>,
+        <https://example.org/traffic/id/sensor/773927>,
+        <https://example.org/traffic/id/sensor/773953> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717580>,
+        <https://example.org/traffic/id/sensor/717583>,
+        <https://example.org/traffic/id/sensor/717585>,
+        <https://example.org/traffic/id/sensor/717587>,
+        <https://example.org/traffic/id/sensor/717592>,
+        <https://example.org/traffic/id/sensor/767585>,
+        <https://example.org/traffic/id/sensor/773974> .
+
+<https://example.org/traffic/id/sensor/717580> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717573>,
+        <https://example.org/traffic/id/sensor/717578>,
+        <https://example.org/traffic/id/sensor/718204>,
+        <https://example.org/traffic/id/sensor/760987>,
+        <https://example.org/traffic/id/sensor/761003>,
+        <https://example.org/traffic/id/sensor/773869>,
+        <https://example.org/traffic/id/sensor/773904>,
+        <https://example.org/traffic/id/sensor/773916>,
+        <https://example.org/traffic/id/sensor/773927>,
+        <https://example.org/traffic/id/sensor/773953> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717583>,
+        <https://example.org/traffic/id/sensor/717585>,
+        <https://example.org/traffic/id/sensor/717587>,
+        <https://example.org/traffic/id/sensor/717592>,
+        <https://example.org/traffic/id/sensor/767585>,
+        <https://example.org/traffic/id/sensor/773974> .
+
+<https://example.org/traffic/id/sensor/717583> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717573>,
+        <https://example.org/traffic/id/sensor/717578>,
+        <https://example.org/traffic/id/sensor/717580>,
+        <https://example.org/traffic/id/sensor/718204>,
+        <https://example.org/traffic/id/sensor/760987>,
+        <https://example.org/traffic/id/sensor/761003>,
+        <https://example.org/traffic/id/sensor/773869>,
+        <https://example.org/traffic/id/sensor/773904>,
+        <https://example.org/traffic/id/sensor/773916>,
+        <https://example.org/traffic/id/sensor/773927>,
+        <https://example.org/traffic/id/sensor/773953> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717585>,
+        <https://example.org/traffic/id/sensor/717587>,
+        <https://example.org/traffic/id/sensor/717592>,
+        <https://example.org/traffic/id/sensor/767585>,
+        <https://example.org/traffic/id/sensor/773974> .
+
+<https://example.org/traffic/id/sensor/717585> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717573>,
+        <https://example.org/traffic/id/sensor/717578>,
+        <https://example.org/traffic/id/sensor/717580>,
+        <https://example.org/traffic/id/sensor/717583>,
+        <https://example.org/traffic/id/sensor/718204>,
+        <https://example.org/traffic/id/sensor/760987>,
+        <https://example.org/traffic/id/sensor/761003>,
+        <https://example.org/traffic/id/sensor/773869>,
+        <https://example.org/traffic/id/sensor/773904>,
+        <https://example.org/traffic/id/sensor/773916>,
+        <https://example.org/traffic/id/sensor/773927>,
+        <https://example.org/traffic/id/sensor/773953> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717587>,
+        <https://example.org/traffic/id/sensor/717592>,
+        <https://example.org/traffic/id/sensor/767585>,
+        <https://example.org/traffic/id/sensor/773974> .
+
+<https://example.org/traffic/id/sensor/717587> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717573>,
+        <https://example.org/traffic/id/sensor/717578>,
+        <https://example.org/traffic/id/sensor/717580>,
+        <https://example.org/traffic/id/sensor/717583>,
+        <https://example.org/traffic/id/sensor/717585>,
+        <https://example.org/traffic/id/sensor/718204>,
+        <https://example.org/traffic/id/sensor/760987>,
+        <https://example.org/traffic/id/sensor/761003>,
+        <https://example.org/traffic/id/sensor/773869>,
+        <https://example.org/traffic/id/sensor/773904>,
+        <https://example.org/traffic/id/sensor/773916>,
+        <https://example.org/traffic/id/sensor/773927>,
+        <https://example.org/traffic/id/sensor/773953> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717592>,
+        <https://example.org/traffic/id/sensor/767585>,
+        <https://example.org/traffic/id/sensor/773974> .
+
+<https://example.org/traffic/id/sensor/718204> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717573>,
+        <https://example.org/traffic/id/sensor/760987>,
+        <https://example.org/traffic/id/sensor/761003>,
+        <https://example.org/traffic/id/sensor/773869>,
+        <https://example.org/traffic/id/sensor/773904> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717578>,
+        <https://example.org/traffic/id/sensor/717580>,
+        <https://example.org/traffic/id/sensor/717583>,
+        <https://example.org/traffic/id/sensor/717585>,
+        <https://example.org/traffic/id/sensor/717587>,
+        <https://example.org/traffic/id/sensor/717592>,
+        <https://example.org/traffic/id/sensor/718379>,
+        <https://example.org/traffic/id/sensor/767585>,
+        <https://example.org/traffic/id/sensor/773916>,
+        <https://example.org/traffic/id/sensor/773927>,
+        <https://example.org/traffic/id/sensor/773974> .
+
+<https://example.org/traffic/id/sensor/760024> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717508>,
+        <https://example.org/traffic/id/sensor/717821>,
+        <https://example.org/traffic/id/sensor/737529>,
+        <https://example.org/traffic/id/sensor/764781>,
+        <https://example.org/traffic/id/sensor/765171>,
+        <https://example.org/traffic/id/sensor/765265>,
+        <https://example.org/traffic/id/sensor/765273>,
+        <https://example.org/traffic/id/sensor/767053>,
+        <https://example.org/traffic/id/sensor/767350>,
+        <https://example.org/traffic/id/sensor/767366>,
+        <https://example.org/traffic/id/sensor/772140>,
+        <https://example.org/traffic/id/sensor/772151>,
+        <https://example.org/traffic/id/sensor/772167>,
+        <https://example.org/traffic/id/sensor/772597> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717499>,
+        <https://example.org/traffic/id/sensor/769430> .
+
+<https://example.org/traffic/id/sensor/764781> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717508>,
+        <https://example.org/traffic/id/sensor/717821>,
+        <https://example.org/traffic/id/sensor/737529>,
+        <https://example.org/traffic/id/sensor/765171>,
+        <https://example.org/traffic/id/sensor/765265>,
+        <https://example.org/traffic/id/sensor/765273>,
+        <https://example.org/traffic/id/sensor/767053>,
+        <https://example.org/traffic/id/sensor/767350>,
+        <https://example.org/traffic/id/sensor/767366>,
+        <https://example.org/traffic/id/sensor/772140>,
+        <https://example.org/traffic/id/sensor/772151>,
+        <https://example.org/traffic/id/sensor/772167>,
+        <https://example.org/traffic/id/sensor/772597> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717499>,
+        <https://example.org/traffic/id/sensor/760024>,
+        <https://example.org/traffic/id/sensor/769430> .
+
+<https://example.org/traffic/id/sensor/769430> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717508>,
+        <https://example.org/traffic/id/sensor/717821>,
+        <https://example.org/traffic/id/sensor/737529>,
+        <https://example.org/traffic/id/sensor/760024>,
+        <https://example.org/traffic/id/sensor/764781>,
+        <https://example.org/traffic/id/sensor/765171>,
+        <https://example.org/traffic/id/sensor/765265>,
+        <https://example.org/traffic/id/sensor/765273>,
+        <https://example.org/traffic/id/sensor/767053>,
+        <https://example.org/traffic/id/sensor/767350>,
+        <https://example.org/traffic/id/sensor/767366>,
+        <https://example.org/traffic/id/sensor/772140>,
+        <https://example.org/traffic/id/sensor/772151>,
+        <https://example.org/traffic/id/sensor/772167>,
+        <https://example.org/traffic/id/sensor/772597> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717499> .
+
+<https://example.org/traffic/id/sensor/773916> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717573>,
+        <https://example.org/traffic/id/sensor/718204>,
+        <https://example.org/traffic/id/sensor/760987>,
+        <https://example.org/traffic/id/sensor/761003>,
+        <https://example.org/traffic/id/sensor/773869>,
+        <https://example.org/traffic/id/sensor/773904>,
+        <https://example.org/traffic/id/sensor/773953> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717578>,
+        <https://example.org/traffic/id/sensor/717580>,
+        <https://example.org/traffic/id/sensor/717583>,
+        <https://example.org/traffic/id/sensor/717585>,
+        <https://example.org/traffic/id/sensor/717587>,
+        <https://example.org/traffic/id/sensor/717592>,
+        <https://example.org/traffic/id/sensor/718379>,
+        <https://example.org/traffic/id/sensor/767585>,
+        <https://example.org/traffic/id/sensor/773927>,
+        <https://example.org/traffic/id/sensor/773974> .
+
+<https://example.org/traffic/id/sensor/773927> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717573>,
+        <https://example.org/traffic/id/sensor/718204>,
+        <https://example.org/traffic/id/sensor/760987>,
+        <https://example.org/traffic/id/sensor/761003>,
+        <https://example.org/traffic/id/sensor/773869>,
+        <https://example.org/traffic/id/sensor/773904>,
+        <https://example.org/traffic/id/sensor/773916>,
+        <https://example.org/traffic/id/sensor/773953> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717578>,
+        <https://example.org/traffic/id/sensor/717580>,
+        <https://example.org/traffic/id/sensor/717583>,
+        <https://example.org/traffic/id/sensor/717585>,
+        <https://example.org/traffic/id/sensor/717587>,
+        <https://example.org/traffic/id/sensor/717592>,
+        <https://example.org/traffic/id/sensor/718379>,
+        <https://example.org/traffic/id/sensor/767585>,
+        <https://example.org/traffic/id/sensor/773974> .
+
+<https://example.org/traffic/id/sensor/773953> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717573>,
+        <https://example.org/traffic/id/sensor/760987>,
+        <https://example.org/traffic/id/sensor/761003>,
+        <https://example.org/traffic/id/sensor/773869>,
+        <https://example.org/traffic/id/sensor/773904> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717578>,
+        <https://example.org/traffic/id/sensor/717580>,
+        <https://example.org/traffic/id/sensor/717583>,
+        <https://example.org/traffic/id/sensor/717585>,
+        <https://example.org/traffic/id/sensor/717587>,
+        <https://example.org/traffic/id/sensor/717592>,
+        <https://example.org/traffic/id/sensor/718090>,
+        <https://example.org/traffic/id/sensor/718379>,
+        <https://example.org/traffic/id/sensor/767585>,
+        <https://example.org/traffic/id/sensor/773916>,
+        <https://example.org/traffic/id/sensor/773927>,
+        <https://example.org/traffic/id/sensor/773974> .
+
+<https://example.org/traffic/id/sensor/717573> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/760987> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717578>,
+        <https://example.org/traffic/id/sensor/717580>,
+        <https://example.org/traffic/id/sensor/717583>,
+        <https://example.org/traffic/id/sensor/717585>,
+        <https://example.org/traffic/id/sensor/717587>,
+        <https://example.org/traffic/id/sensor/717592>,
+        <https://example.org/traffic/id/sensor/718090>,
+        <https://example.org/traffic/id/sensor/718204>,
+        <https://example.org/traffic/id/sensor/718379>,
+        <https://example.org/traffic/id/sensor/761003>,
+        <https://example.org/traffic/id/sensor/767585>,
+        <https://example.org/traffic/id/sensor/773869>,
+        <https://example.org/traffic/id/sensor/773904>,
+        <https://example.org/traffic/id/sensor/773916>,
+        <https://example.org/traffic/id/sensor/773927>,
+        <https://example.org/traffic/id/sensor/773953>,
+        <https://example.org/traffic/id/sensor/773974> .
+
+<https://example.org/traffic/id/sensor/760987> a sosa:Sensor ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717573>,
+        <https://example.org/traffic/id/sensor/717578>,
+        <https://example.org/traffic/id/sensor/717580>,
+        <https://example.org/traffic/id/sensor/717583>,
+        <https://example.org/traffic/id/sensor/717585>,
+        <https://example.org/traffic/id/sensor/717587>,
+        <https://example.org/traffic/id/sensor/717592>,
+        <https://example.org/traffic/id/sensor/718090>,
+        <https://example.org/traffic/id/sensor/718204>,
+        <https://example.org/traffic/id/sensor/718379>,
+        <https://example.org/traffic/id/sensor/761003>,
+        <https://example.org/traffic/id/sensor/767585>,
+        <https://example.org/traffic/id/sensor/773869>,
+        <https://example.org/traffic/id/sensor/773904>,
+        <https://example.org/traffic/id/sensor/773916>,
+        <https://example.org/traffic/id/sensor/773927>,
+        <https://example.org/traffic/id/sensor/773953>,
+        <https://example.org/traffic/id/sensor/773974> .
+
+<https://example.org/traffic/id/sensor/761003> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717573>,
+        <https://example.org/traffic/id/sensor/760987>,
+        <https://example.org/traffic/id/sensor/773869> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717578>,
+        <https://example.org/traffic/id/sensor/717580>,
+        <https://example.org/traffic/id/sensor/717583>,
+        <https://example.org/traffic/id/sensor/717585>,
+        <https://example.org/traffic/id/sensor/717587>,
+        <https://example.org/traffic/id/sensor/717592>,
+        <https://example.org/traffic/id/sensor/718090>,
+        <https://example.org/traffic/id/sensor/718204>,
+        <https://example.org/traffic/id/sensor/718379>,
+        <https://example.org/traffic/id/sensor/767585>,
+        <https://example.org/traffic/id/sensor/773904>,
+        <https://example.org/traffic/id/sensor/773916>,
+        <https://example.org/traffic/id/sensor/773927>,
+        <https://example.org/traffic/id/sensor/773953>,
+        <https://example.org/traffic/id/sensor/773974> .
+
+<https://example.org/traffic/id/sensor/761599> a sosa:Sensor ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/716968>,
+        <https://example.org/traffic/id/sensor/717492>,
+        <https://example.org/traffic/id/sensor/717497>,
+        <https://example.org/traffic/id/sensor/717498>,
+        <https://example.org/traffic/id/sensor/717572>,
+        <https://example.org/traffic/id/sensor/717576>,
+        <https://example.org/traffic/id/sensor/718496>,
+        <https://example.org/traffic/id/sensor/718499>,
+        <https://example.org/traffic/id/sensor/761604>,
+        <https://example.org/traffic/id/sensor/769346>,
+        <https://example.org/traffic/id/sensor/769359>,
+        <https://example.org/traffic/id/sensor/769443>,
+        <https://example.org/traffic/id/sensor/769444>,
+        <https://example.org/traffic/id/sensor/769467>,
+        <https://example.org/traffic/id/sensor/773906>,
+        <https://example.org/traffic/id/sensor/773939>,
+        <https://example.org/traffic/id/sensor/773954>,
+        <https://example.org/traffic/id/sensor/774204> .
+
+<https://example.org/traffic/id/sensor/773869> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717573>,
+        <https://example.org/traffic/id/sensor/760987> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717578>,
+        <https://example.org/traffic/id/sensor/717580>,
+        <https://example.org/traffic/id/sensor/717583>,
+        <https://example.org/traffic/id/sensor/717585>,
+        <https://example.org/traffic/id/sensor/717587>,
+        <https://example.org/traffic/id/sensor/717592>,
+        <https://example.org/traffic/id/sensor/718090>,
+        <https://example.org/traffic/id/sensor/718204>,
+        <https://example.org/traffic/id/sensor/718379>,
+        <https://example.org/traffic/id/sensor/761003>,
+        <https://example.org/traffic/id/sensor/767585>,
+        <https://example.org/traffic/id/sensor/773904>,
+        <https://example.org/traffic/id/sensor/773916>,
+        <https://example.org/traffic/id/sensor/773927>,
+        <https://example.org/traffic/id/sensor/773953>,
+        <https://example.org/traffic/id/sensor/773974> .
+
+<https://example.org/traffic/id/sensor/773904> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/717573>,
+        <https://example.org/traffic/id/sensor/760987>,
+        <https://example.org/traffic/id/sensor/761003>,
+        <https://example.org/traffic/id/sensor/773869> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717578>,
+        <https://example.org/traffic/id/sensor/717580>,
+        <https://example.org/traffic/id/sensor/717583>,
+        <https://example.org/traffic/id/sensor/717585>,
+        <https://example.org/traffic/id/sensor/717587>,
+        <https://example.org/traffic/id/sensor/717592>,
+        <https://example.org/traffic/id/sensor/718090>,
+        <https://example.org/traffic/id/sensor/718204>,
+        <https://example.org/traffic/id/sensor/718379>,
+        <https://example.org/traffic/id/sensor/767585>,
+        <https://example.org/traffic/id/sensor/773916>,
+        <https://example.org/traffic/id/sensor/773927>,
+        <https://example.org/traffic/id/sensor/773953>,
+        <https://example.org/traffic/id/sensor/773974> .
+
+<https://example.org/traffic/id/sensor/773974> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716951>,
+        <https://example.org/traffic/id/sensor/716953>,
+        <https://example.org/traffic/id/sensor/717573>,
+        <https://example.org/traffic/id/sensor/717578>,
+        <https://example.org/traffic/id/sensor/717580>,
+        <https://example.org/traffic/id/sensor/717583>,
+        <https://example.org/traffic/id/sensor/717585>,
+        <https://example.org/traffic/id/sensor/717587>,
+        <https://example.org/traffic/id/sensor/718076>,
+        <https://example.org/traffic/id/sensor/718204>,
+        <https://example.org/traffic/id/sensor/718371>,
+        <https://example.org/traffic/id/sensor/760987>,
+        <https://example.org/traffic/id/sensor/761003>,
+        <https://example.org/traffic/id/sensor/767470>,
+        <https://example.org/traffic/id/sensor/767494>,
+        <https://example.org/traffic/id/sensor/767509>,
+        <https://example.org/traffic/id/sensor/767523>,
+        <https://example.org/traffic/id/sensor/767541>,
+        <https://example.org/traffic/id/sensor/767554>,
+        <https://example.org/traffic/id/sensor/767573>,
+        <https://example.org/traffic/id/sensor/773869>,
+        <https://example.org/traffic/id/sensor/773904>,
+        <https://example.org/traffic/id/sensor/773916>,
+        <https://example.org/traffic/id/sensor/773927>,
+        <https://example.org/traffic/id/sensor/773953>,
+        <https://example.org/traffic/id/sensor/773975> .
+
+<https://example.org/traffic/id/sensor/767585> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716951>,
+        <https://example.org/traffic/id/sensor/716953>,
+        <https://example.org/traffic/id/sensor/717573>,
+        <https://example.org/traffic/id/sensor/717578>,
+        <https://example.org/traffic/id/sensor/717580>,
+        <https://example.org/traffic/id/sensor/717583>,
+        <https://example.org/traffic/id/sensor/717585>,
+        <https://example.org/traffic/id/sensor/717587>,
+        <https://example.org/traffic/id/sensor/718204>,
+        <https://example.org/traffic/id/sensor/718371>,
+        <https://example.org/traffic/id/sensor/760987>,
+        <https://example.org/traffic/id/sensor/761003>,
+        <https://example.org/traffic/id/sensor/767471>,
+        <https://example.org/traffic/id/sensor/767494>,
+        <https://example.org/traffic/id/sensor/767509>,
+        <https://example.org/traffic/id/sensor/767523>,
+        <https://example.org/traffic/id/sensor/767541>,
+        <https://example.org/traffic/id/sensor/767554>,
+        <https://example.org/traffic/id/sensor/767573>,
+        <https://example.org/traffic/id/sensor/767620>,
+        <https://example.org/traffic/id/sensor/773869>,
+        <https://example.org/traffic/id/sensor/773904>,
+        <https://example.org/traffic/id/sensor/773916>,
+        <https://example.org/traffic/id/sensor/773927>,
+        <https://example.org/traffic/id/sensor/773953>,
+        <https://example.org/traffic/id/sensor/773975>,
+        <https://example.org/traffic/id/sensor/773996>,
+        <https://example.org/traffic/id/sensor/774012> .
+
+<https://example.org/traffic/id/sensor/718076> a sosa:Sensor ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/716554>,
+        <https://example.org/traffic/id/sensor/717099>,
+        <https://example.org/traffic/id/sensor/717492>,
+        <https://example.org/traffic/id/sensor/717497>,
+        <https://example.org/traffic/id/sensor/717498>,
+        <https://example.org/traffic/id/sensor/717572>,
+        <https://example.org/traffic/id/sensor/717576>,
+        <https://example.org/traffic/id/sensor/717582>,
+        <https://example.org/traffic/id/sensor/718064>,
+        <https://example.org/traffic/id/sensor/718066>,
+        <https://example.org/traffic/id/sensor/718072>,
+        <https://example.org/traffic/id/sensor/718496>,
+        <https://example.org/traffic/id/sensor/718499>,
+        <https://example.org/traffic/id/sensor/762329>,
+        <https://example.org/traffic/id/sensor/767454>,
+        <https://example.org/traffic/id/sensor/767470>,
+        <https://example.org/traffic/id/sensor/767495>,
+        <https://example.org/traffic/id/sensor/767542>,
+        <https://example.org/traffic/id/sensor/767572>,
+        <https://example.org/traffic/id/sensor/767621>,
+        <https://example.org/traffic/id/sensor/769346>,
+        <https://example.org/traffic/id/sensor/769359>,
+        <https://example.org/traffic/id/sensor/769443>,
+        <https://example.org/traffic/id/sensor/769444>,
+        <https://example.org/traffic/id/sensor/769467>,
+        <https://example.org/traffic/id/sensor/773906>,
+        <https://example.org/traffic/id/sensor/773939>,
+        <https://example.org/traffic/id/sensor/773954>,
+        <https://example.org/traffic/id/sensor/773974>,
+        <https://example.org/traffic/id/sensor/774067>,
+        <https://example.org/traffic/id/sensor/774204> .
+
+<https://example.org/traffic/id/sensor/767455> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716951>,
+        <https://example.org/traffic/id/sensor/716953>,
+        <https://example.org/traffic/id/sensor/718371>,
+        <https://example.org/traffic/id/sensor/767494>,
+        <https://example.org/traffic/id/sensor/767509>,
+        <https://example.org/traffic/id/sensor/767523>,
+        <https://example.org/traffic/id/sensor/767541>,
+        <https://example.org/traffic/id/sensor/767554>,
+        <https://example.org/traffic/id/sensor/767573>,
+        <https://example.org/traffic/id/sensor/767620> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/716554>,
+        <https://example.org/traffic/id/sensor/717099>,
+        <https://example.org/traffic/id/sensor/717492>,
+        <https://example.org/traffic/id/sensor/717497>,
+        <https://example.org/traffic/id/sensor/717498>,
+        <https://example.org/traffic/id/sensor/717572>,
+        <https://example.org/traffic/id/sensor/717576>,
+        <https://example.org/traffic/id/sensor/717582>,
+        <https://example.org/traffic/id/sensor/717590>,
+        <https://example.org/traffic/id/sensor/718496>,
+        <https://example.org/traffic/id/sensor/718499>,
+        <https://example.org/traffic/id/sensor/769346>,
+        <https://example.org/traffic/id/sensor/769359>,
+        <https://example.org/traffic/id/sensor/769443>,
+        <https://example.org/traffic/id/sensor/769444>,
+        <https://example.org/traffic/id/sensor/769467>,
+        <https://example.org/traffic/id/sensor/773906>,
+        <https://example.org/traffic/id/sensor/773939>,
+        <https://example.org/traffic/id/sensor/773954>,
+        <https://example.org/traffic/id/sensor/774067>,
+        <https://example.org/traffic/id/sensor/774204> .
+
+<https://example.org/traffic/id/sensor/716953> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716951>,
+        <https://example.org/traffic/id/sensor/718371> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/716554>,
+        <https://example.org/traffic/id/sensor/717099>,
+        <https://example.org/traffic/id/sensor/717492>,
+        <https://example.org/traffic/id/sensor/717497>,
+        <https://example.org/traffic/id/sensor/717498>,
+        <https://example.org/traffic/id/sensor/717572>,
+        <https://example.org/traffic/id/sensor/717576>,
+        <https://example.org/traffic/id/sensor/717582>,
+        <https://example.org/traffic/id/sensor/717590>,
+        <https://example.org/traffic/id/sensor/717595>,
+        <https://example.org/traffic/id/sensor/718496>,
+        <https://example.org/traffic/id/sensor/718499>,
+        <https://example.org/traffic/id/sensor/767455>,
+        <https://example.org/traffic/id/sensor/767554>,
+        <https://example.org/traffic/id/sensor/767573>,
+        <https://example.org/traffic/id/sensor/767585>,
+        <https://example.org/traffic/id/sensor/767620>,
+        <https://example.org/traffic/id/sensor/769346>,
+        <https://example.org/traffic/id/sensor/769359>,
+        <https://example.org/traffic/id/sensor/769443>,
+        <https://example.org/traffic/id/sensor/769444>,
+        <https://example.org/traffic/id/sensor/769467>,
+        <https://example.org/traffic/id/sensor/773906>,
+        <https://example.org/traffic/id/sensor/773939>,
+        <https://example.org/traffic/id/sensor/773954>,
+        <https://example.org/traffic/id/sensor/773974>,
+        <https://example.org/traffic/id/sensor/773995>,
+        <https://example.org/traffic/id/sensor/774011>,
+        <https://example.org/traffic/id/sensor/774067>,
+        <https://example.org/traffic/id/sensor/774204> .
+
+<https://example.org/traffic/id/sensor/717590> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716951>,
+        <https://example.org/traffic/id/sensor/716953>,
+        <https://example.org/traffic/id/sensor/718371>,
+        <https://example.org/traffic/id/sensor/767455>,
+        <https://example.org/traffic/id/sensor/767494>,
+        <https://example.org/traffic/id/sensor/767509>,
+        <https://example.org/traffic/id/sensor/767523>,
+        <https://example.org/traffic/id/sensor/767541>,
+        <https://example.org/traffic/id/sensor/767554>,
+        <https://example.org/traffic/id/sensor/767573>,
+        <https://example.org/traffic/id/sensor/767620>,
+        <https://example.org/traffic/id/sensor/773975> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/716554>,
+        <https://example.org/traffic/id/sensor/717099>,
+        <https://example.org/traffic/id/sensor/717492>,
+        <https://example.org/traffic/id/sensor/717497>,
+        <https://example.org/traffic/id/sensor/717498>,
+        <https://example.org/traffic/id/sensor/717572>,
+        <https://example.org/traffic/id/sensor/717576>,
+        <https://example.org/traffic/id/sensor/717582>,
+        <https://example.org/traffic/id/sensor/718496>,
+        <https://example.org/traffic/id/sensor/718499>,
+        <https://example.org/traffic/id/sensor/769346>,
+        <https://example.org/traffic/id/sensor/769359>,
+        <https://example.org/traffic/id/sensor/769443>,
+        <https://example.org/traffic/id/sensor/769444>,
+        <https://example.org/traffic/id/sensor/769467>,
+        <https://example.org/traffic/id/sensor/773906>,
+        <https://example.org/traffic/id/sensor/773939>,
+        <https://example.org/traffic/id/sensor/773954>,
+        <https://example.org/traffic/id/sensor/774067>,
+        <https://example.org/traffic/id/sensor/774204> .
+
+<https://example.org/traffic/id/sensor/718371> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716951> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/716554>,
+        <https://example.org/traffic/id/sensor/716953>,
+        <https://example.org/traffic/id/sensor/717099>,
+        <https://example.org/traffic/id/sensor/717492>,
+        <https://example.org/traffic/id/sensor/717497>,
+        <https://example.org/traffic/id/sensor/717498>,
+        <https://example.org/traffic/id/sensor/717572>,
+        <https://example.org/traffic/id/sensor/717576>,
+        <https://example.org/traffic/id/sensor/717582>,
+        <https://example.org/traffic/id/sensor/717590>,
+        <https://example.org/traffic/id/sensor/717595>,
+        <https://example.org/traffic/id/sensor/718496>,
+        <https://example.org/traffic/id/sensor/718499>,
+        <https://example.org/traffic/id/sensor/767455>,
+        <https://example.org/traffic/id/sensor/767554>,
+        <https://example.org/traffic/id/sensor/767573>,
+        <https://example.org/traffic/id/sensor/767585>,
+        <https://example.org/traffic/id/sensor/767620>,
+        <https://example.org/traffic/id/sensor/769346>,
+        <https://example.org/traffic/id/sensor/769359>,
+        <https://example.org/traffic/id/sensor/769443>,
+        <https://example.org/traffic/id/sensor/769444>,
+        <https://example.org/traffic/id/sensor/769467>,
+        <https://example.org/traffic/id/sensor/773906>,
+        <https://example.org/traffic/id/sensor/773939>,
+        <https://example.org/traffic/id/sensor/773954>,
+        <https://example.org/traffic/id/sensor/773974>,
+        <https://example.org/traffic/id/sensor/773995>,
+        <https://example.org/traffic/id/sensor/774011>,
+        <https://example.org/traffic/id/sensor/774067>,
+        <https://example.org/traffic/id/sensor/774204> .
+
+<https://example.org/traffic/id/sensor/767620> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716951>,
+        <https://example.org/traffic/id/sensor/716953>,
+        <https://example.org/traffic/id/sensor/718371>,
+        <https://example.org/traffic/id/sensor/767494>,
+        <https://example.org/traffic/id/sensor/767509>,
+        <https://example.org/traffic/id/sensor/767523>,
+        <https://example.org/traffic/id/sensor/767541>,
+        <https://example.org/traffic/id/sensor/767554>,
+        <https://example.org/traffic/id/sensor/767573> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/716554>,
+        <https://example.org/traffic/id/sensor/717099>,
+        <https://example.org/traffic/id/sensor/717492>,
+        <https://example.org/traffic/id/sensor/717497>,
+        <https://example.org/traffic/id/sensor/717498>,
+        <https://example.org/traffic/id/sensor/717572>,
+        <https://example.org/traffic/id/sensor/717576>,
+        <https://example.org/traffic/id/sensor/717582>,
+        <https://example.org/traffic/id/sensor/717590>,
+        <https://example.org/traffic/id/sensor/718496>,
+        <https://example.org/traffic/id/sensor/718499>,
+        <https://example.org/traffic/id/sensor/767455>,
+        <https://example.org/traffic/id/sensor/767585>,
+        <https://example.org/traffic/id/sensor/769346>,
+        <https://example.org/traffic/id/sensor/769359>,
+        <https://example.org/traffic/id/sensor/769443>,
+        <https://example.org/traffic/id/sensor/769444>,
+        <https://example.org/traffic/id/sensor/769467>,
+        <https://example.org/traffic/id/sensor/773906>,
+        <https://example.org/traffic/id/sensor/773939>,
+        <https://example.org/traffic/id/sensor/773954>,
+        <https://example.org/traffic/id/sensor/774067>,
+        <https://example.org/traffic/id/sensor/774204> .
+
+<https://example.org/traffic/id/sensor/773975> a sosa:Sensor ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/716554>,
+        <https://example.org/traffic/id/sensor/717099>,
+        <https://example.org/traffic/id/sensor/717492>,
+        <https://example.org/traffic/id/sensor/717497>,
+        <https://example.org/traffic/id/sensor/717498>,
+        <https://example.org/traffic/id/sensor/717572>,
+        <https://example.org/traffic/id/sensor/717576>,
+        <https://example.org/traffic/id/sensor/717582>,
+        <https://example.org/traffic/id/sensor/717590>,
+        <https://example.org/traffic/id/sensor/718064>,
+        <https://example.org/traffic/id/sensor/718066>,
+        <https://example.org/traffic/id/sensor/718496>,
+        <https://example.org/traffic/id/sensor/718499>,
+        <https://example.org/traffic/id/sensor/762329>,
+        <https://example.org/traffic/id/sensor/767454>,
+        <https://example.org/traffic/id/sensor/767471>,
+        <https://example.org/traffic/id/sensor/767495>,
+        <https://example.org/traffic/id/sensor/767542>,
+        <https://example.org/traffic/id/sensor/767572>,
+        <https://example.org/traffic/id/sensor/767585>,
+        <https://example.org/traffic/id/sensor/767621>,
+        <https://example.org/traffic/id/sensor/769346>,
+        <https://example.org/traffic/id/sensor/769359>,
+        <https://example.org/traffic/id/sensor/769443>,
+        <https://example.org/traffic/id/sensor/769444>,
+        <https://example.org/traffic/id/sensor/769467>,
+        <https://example.org/traffic/id/sensor/773906>,
+        <https://example.org/traffic/id/sensor/773939>,
+        <https://example.org/traffic/id/sensor/773954>,
+        <https://example.org/traffic/id/sensor/773974>,
+        <https://example.org/traffic/id/sensor/774067>,
+        <https://example.org/traffic/id/sensor/774204> .
+
+<https://example.org/traffic/id/sensor/716554> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716951>,
+        <https://example.org/traffic/id/sensor/716953>,
+        <https://example.org/traffic/id/sensor/717099>,
+        <https://example.org/traffic/id/sensor/717582>,
+        <https://example.org/traffic/id/sensor/717590>,
+        <https://example.org/traffic/id/sensor/718076>,
+        <https://example.org/traffic/id/sensor/718371>,
+        <https://example.org/traffic/id/sensor/767455>,
+        <https://example.org/traffic/id/sensor/767494>,
+        <https://example.org/traffic/id/sensor/767509>,
+        <https://example.org/traffic/id/sensor/767523>,
+        <https://example.org/traffic/id/sensor/767541>,
+        <https://example.org/traffic/id/sensor/767554>,
+        <https://example.org/traffic/id/sensor/767573>,
+        <https://example.org/traffic/id/sensor/767620>,
+        <https://example.org/traffic/id/sensor/773975> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717492>,
+        <https://example.org/traffic/id/sensor/717497>,
+        <https://example.org/traffic/id/sensor/717498>,
+        <https://example.org/traffic/id/sensor/717572>,
+        <https://example.org/traffic/id/sensor/717576>,
+        <https://example.org/traffic/id/sensor/718496>,
+        <https://example.org/traffic/id/sensor/718499>,
+        <https://example.org/traffic/id/sensor/769346>,
+        <https://example.org/traffic/id/sensor/769359>,
+        <https://example.org/traffic/id/sensor/769443>,
+        <https://example.org/traffic/id/sensor/769444>,
+        <https://example.org/traffic/id/sensor/769467>,
+        <https://example.org/traffic/id/sensor/773906>,
+        <https://example.org/traffic/id/sensor/773939>,
+        <https://example.org/traffic/id/sensor/773954>,
+        <https://example.org/traffic/id/sensor/774067>,
+        <https://example.org/traffic/id/sensor/774204> .
+
+<https://example.org/traffic/id/sensor/716951> a sosa:Sensor ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/716554>,
+        <https://example.org/traffic/id/sensor/716953>,
+        <https://example.org/traffic/id/sensor/716956>,
+        <https://example.org/traffic/id/sensor/717099>,
+        <https://example.org/traffic/id/sensor/717492>,
+        <https://example.org/traffic/id/sensor/717497>,
+        <https://example.org/traffic/id/sensor/717498>,
+        <https://example.org/traffic/id/sensor/717572>,
+        <https://example.org/traffic/id/sensor/717576>,
+        <https://example.org/traffic/id/sensor/717582>,
+        <https://example.org/traffic/id/sensor/717590>,
+        <https://example.org/traffic/id/sensor/717595>,
+        <https://example.org/traffic/id/sensor/718371>,
+        <https://example.org/traffic/id/sensor/718496>,
+        <https://example.org/traffic/id/sensor/718499>,
+        <https://example.org/traffic/id/sensor/767455>,
+        <https://example.org/traffic/id/sensor/767554>,
+        <https://example.org/traffic/id/sensor/767573>,
+        <https://example.org/traffic/id/sensor/767585>,
+        <https://example.org/traffic/id/sensor/767620>,
+        <https://example.org/traffic/id/sensor/769346>,
+        <https://example.org/traffic/id/sensor/769359>,
+        <https://example.org/traffic/id/sensor/769443>,
+        <https://example.org/traffic/id/sensor/769444>,
+        <https://example.org/traffic/id/sensor/769467>,
+        <https://example.org/traffic/id/sensor/773906>,
+        <https://example.org/traffic/id/sensor/773939>,
+        <https://example.org/traffic/id/sensor/773954>,
+        <https://example.org/traffic/id/sensor/773974>,
+        <https://example.org/traffic/id/sensor/773995>,
+        <https://example.org/traffic/id/sensor/774011>,
+        <https://example.org/traffic/id/sensor/774067>,
+        <https://example.org/traffic/id/sensor/774204> .
+
+<https://example.org/traffic/id/sensor/717099> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716951>,
+        <https://example.org/traffic/id/sensor/716953>,
+        <https://example.org/traffic/id/sensor/717590>,
+        <https://example.org/traffic/id/sensor/718076>,
+        <https://example.org/traffic/id/sensor/718371>,
+        <https://example.org/traffic/id/sensor/767455>,
+        <https://example.org/traffic/id/sensor/767494>,
+        <https://example.org/traffic/id/sensor/767509>,
+        <https://example.org/traffic/id/sensor/767523>,
+        <https://example.org/traffic/id/sensor/767541>,
+        <https://example.org/traffic/id/sensor/767554>,
+        <https://example.org/traffic/id/sensor/767573>,
+        <https://example.org/traffic/id/sensor/767620>,
+        <https://example.org/traffic/id/sensor/773975> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/716554>,
+        <https://example.org/traffic/id/sensor/717492>,
+        <https://example.org/traffic/id/sensor/717497>,
+        <https://example.org/traffic/id/sensor/717498>,
+        <https://example.org/traffic/id/sensor/717572>,
+        <https://example.org/traffic/id/sensor/717576>,
+        <https://example.org/traffic/id/sensor/717582>,
+        <https://example.org/traffic/id/sensor/718496>,
+        <https://example.org/traffic/id/sensor/718499>,
+        <https://example.org/traffic/id/sensor/769346>,
+        <https://example.org/traffic/id/sensor/769359>,
+        <https://example.org/traffic/id/sensor/769443>,
+        <https://example.org/traffic/id/sensor/769444>,
+        <https://example.org/traffic/id/sensor/769467>,
+        <https://example.org/traffic/id/sensor/773906>,
+        <https://example.org/traffic/id/sensor/773939>,
+        <https://example.org/traffic/id/sensor/773954>,
+        <https://example.org/traffic/id/sensor/774067>,
+        <https://example.org/traffic/id/sensor/774204> .
+
+<https://example.org/traffic/id/sensor/717576> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716554>,
+        <https://example.org/traffic/id/sensor/716951>,
+        <https://example.org/traffic/id/sensor/716953>,
+        <https://example.org/traffic/id/sensor/717099>,
+        <https://example.org/traffic/id/sensor/717582>,
+        <https://example.org/traffic/id/sensor/717590>,
+        <https://example.org/traffic/id/sensor/718076>,
+        <https://example.org/traffic/id/sensor/718371>,
+        <https://example.org/traffic/id/sensor/761599>,
+        <https://example.org/traffic/id/sensor/767455>,
+        <https://example.org/traffic/id/sensor/767494>,
+        <https://example.org/traffic/id/sensor/767509>,
+        <https://example.org/traffic/id/sensor/767523>,
+        <https://example.org/traffic/id/sensor/767541>,
+        <https://example.org/traffic/id/sensor/767554>,
+        <https://example.org/traffic/id/sensor/767573>,
+        <https://example.org/traffic/id/sensor/767620>,
+        <https://example.org/traffic/id/sensor/773975>,
+        <https://example.org/traffic/id/sensor/774067> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717492>,
+        <https://example.org/traffic/id/sensor/717497>,
+        <https://example.org/traffic/id/sensor/717498>,
+        <https://example.org/traffic/id/sensor/717572>,
+        <https://example.org/traffic/id/sensor/718496>,
+        <https://example.org/traffic/id/sensor/718499>,
+        <https://example.org/traffic/id/sensor/769346>,
+        <https://example.org/traffic/id/sensor/769359>,
+        <https://example.org/traffic/id/sensor/769443>,
+        <https://example.org/traffic/id/sensor/769444>,
+        <https://example.org/traffic/id/sensor/769467>,
+        <https://example.org/traffic/id/sensor/773906>,
+        <https://example.org/traffic/id/sensor/773939>,
+        <https://example.org/traffic/id/sensor/774204> .
+
+<https://example.org/traffic/id/sensor/717582> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716951>,
+        <https://example.org/traffic/id/sensor/716953>,
+        <https://example.org/traffic/id/sensor/717099>,
+        <https://example.org/traffic/id/sensor/717590>,
+        <https://example.org/traffic/id/sensor/718076>,
+        <https://example.org/traffic/id/sensor/718371>,
+        <https://example.org/traffic/id/sensor/767455>,
+        <https://example.org/traffic/id/sensor/767494>,
+        <https://example.org/traffic/id/sensor/767509>,
+        <https://example.org/traffic/id/sensor/767523>,
+        <https://example.org/traffic/id/sensor/767541>,
+        <https://example.org/traffic/id/sensor/767554>,
+        <https://example.org/traffic/id/sensor/767573>,
+        <https://example.org/traffic/id/sensor/767620>,
+        <https://example.org/traffic/id/sensor/773975> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/716554>,
+        <https://example.org/traffic/id/sensor/717492>,
+        <https://example.org/traffic/id/sensor/717497>,
+        <https://example.org/traffic/id/sensor/717498>,
+        <https://example.org/traffic/id/sensor/717572>,
+        <https://example.org/traffic/id/sensor/717576>,
+        <https://example.org/traffic/id/sensor/718496>,
+        <https://example.org/traffic/id/sensor/718499>,
+        <https://example.org/traffic/id/sensor/769346>,
+        <https://example.org/traffic/id/sensor/769359>,
+        <https://example.org/traffic/id/sensor/769443>,
+        <https://example.org/traffic/id/sensor/769444>,
+        <https://example.org/traffic/id/sensor/769467>,
+        <https://example.org/traffic/id/sensor/773906>,
+        <https://example.org/traffic/id/sensor/773939>,
+        <https://example.org/traffic/id/sensor/773954>,
+        <https://example.org/traffic/id/sensor/774067>,
+        <https://example.org/traffic/id/sensor/774204> .
+
+<https://example.org/traffic/id/sensor/718496> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716554>,
+        <https://example.org/traffic/id/sensor/716951>,
+        <https://example.org/traffic/id/sensor/716953>,
+        <https://example.org/traffic/id/sensor/717099>,
+        <https://example.org/traffic/id/sensor/717572>,
+        <https://example.org/traffic/id/sensor/717576>,
+        <https://example.org/traffic/id/sensor/717582>,
+        <https://example.org/traffic/id/sensor/717590>,
+        <https://example.org/traffic/id/sensor/718076>,
+        <https://example.org/traffic/id/sensor/718371>,
+        <https://example.org/traffic/id/sensor/718499>,
+        <https://example.org/traffic/id/sensor/761599>,
+        <https://example.org/traffic/id/sensor/767455>,
+        <https://example.org/traffic/id/sensor/767494>,
+        <https://example.org/traffic/id/sensor/767509>,
+        <https://example.org/traffic/id/sensor/767523>,
+        <https://example.org/traffic/id/sensor/767541>,
+        <https://example.org/traffic/id/sensor/767554>,
+        <https://example.org/traffic/id/sensor/767573>,
+        <https://example.org/traffic/id/sensor/767620>,
+        <https://example.org/traffic/id/sensor/773906>,
+        <https://example.org/traffic/id/sensor/773954>,
+        <https://example.org/traffic/id/sensor/773975>,
+        <https://example.org/traffic/id/sensor/774067> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717492>,
+        <https://example.org/traffic/id/sensor/717497>,
+        <https://example.org/traffic/id/sensor/717498>,
+        <https://example.org/traffic/id/sensor/769346>,
+        <https://example.org/traffic/id/sensor/769359>,
+        <https://example.org/traffic/id/sensor/769443>,
+        <https://example.org/traffic/id/sensor/769444>,
+        <https://example.org/traffic/id/sensor/769467>,
+        <https://example.org/traffic/id/sensor/773939> .
+
+<https://example.org/traffic/id/sensor/767494> a sosa:Sensor ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/716554>,
+        <https://example.org/traffic/id/sensor/717099>,
+        <https://example.org/traffic/id/sensor/717492>,
+        <https://example.org/traffic/id/sensor/717497>,
+        <https://example.org/traffic/id/sensor/717498>,
+        <https://example.org/traffic/id/sensor/717572>,
+        <https://example.org/traffic/id/sensor/717576>,
+        <https://example.org/traffic/id/sensor/717582>,
+        <https://example.org/traffic/id/sensor/717590>,
+        <https://example.org/traffic/id/sensor/717595>,
+        <https://example.org/traffic/id/sensor/718496>,
+        <https://example.org/traffic/id/sensor/718499>,
+        <https://example.org/traffic/id/sensor/767455>,
+        <https://example.org/traffic/id/sensor/767509>,
+        <https://example.org/traffic/id/sensor/767523>,
+        <https://example.org/traffic/id/sensor/767541>,
+        <https://example.org/traffic/id/sensor/767554>,
+        <https://example.org/traffic/id/sensor/767573>,
+        <https://example.org/traffic/id/sensor/767585>,
+        <https://example.org/traffic/id/sensor/767620>,
+        <https://example.org/traffic/id/sensor/769346>,
+        <https://example.org/traffic/id/sensor/769359>,
+        <https://example.org/traffic/id/sensor/769443>,
+        <https://example.org/traffic/id/sensor/769444>,
+        <https://example.org/traffic/id/sensor/769467>,
+        <https://example.org/traffic/id/sensor/773906>,
+        <https://example.org/traffic/id/sensor/773939>,
+        <https://example.org/traffic/id/sensor/773954>,
+        <https://example.org/traffic/id/sensor/773974>,
+        <https://example.org/traffic/id/sensor/773995>,
+        <https://example.org/traffic/id/sensor/774011>,
+        <https://example.org/traffic/id/sensor/774067>,
+        <https://example.org/traffic/id/sensor/774204> .
+
+<https://example.org/traffic/id/sensor/767509> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/767494> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/716554>,
+        <https://example.org/traffic/id/sensor/717099>,
+        <https://example.org/traffic/id/sensor/717492>,
+        <https://example.org/traffic/id/sensor/717497>,
+        <https://example.org/traffic/id/sensor/717498>,
+        <https://example.org/traffic/id/sensor/717572>,
+        <https://example.org/traffic/id/sensor/717576>,
+        <https://example.org/traffic/id/sensor/717582>,
+        <https://example.org/traffic/id/sensor/717590>,
+        <https://example.org/traffic/id/sensor/717595>,
+        <https://example.org/traffic/id/sensor/718496>,
+        <https://example.org/traffic/id/sensor/718499>,
+        <https://example.org/traffic/id/sensor/767455>,
+        <https://example.org/traffic/id/sensor/767523>,
+        <https://example.org/traffic/id/sensor/767541>,
+        <https://example.org/traffic/id/sensor/767554>,
+        <https://example.org/traffic/id/sensor/767573>,
+        <https://example.org/traffic/id/sensor/767585>,
+        <https://example.org/traffic/id/sensor/767620>,
+        <https://example.org/traffic/id/sensor/769346>,
+        <https://example.org/traffic/id/sensor/769359>,
+        <https://example.org/traffic/id/sensor/769443>,
+        <https://example.org/traffic/id/sensor/769444>,
+        <https://example.org/traffic/id/sensor/769467>,
+        <https://example.org/traffic/id/sensor/773906>,
+        <https://example.org/traffic/id/sensor/773939>,
+        <https://example.org/traffic/id/sensor/773954>,
+        <https://example.org/traffic/id/sensor/773974>,
+        <https://example.org/traffic/id/sensor/773995>,
+        <https://example.org/traffic/id/sensor/774011>,
+        <https://example.org/traffic/id/sensor/774067>,
+        <https://example.org/traffic/id/sensor/774204> .
+
+<https://example.org/traffic/id/sensor/767523> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/767494>,
+        <https://example.org/traffic/id/sensor/767509> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/716554>,
+        <https://example.org/traffic/id/sensor/717099>,
+        <https://example.org/traffic/id/sensor/717492>,
+        <https://example.org/traffic/id/sensor/717497>,
+        <https://example.org/traffic/id/sensor/717498>,
+        <https://example.org/traffic/id/sensor/717572>,
+        <https://example.org/traffic/id/sensor/717576>,
+        <https://example.org/traffic/id/sensor/717582>,
+        <https://example.org/traffic/id/sensor/717590>,
+        <https://example.org/traffic/id/sensor/717595>,
+        <https://example.org/traffic/id/sensor/718496>,
+        <https://example.org/traffic/id/sensor/718499>,
+        <https://example.org/traffic/id/sensor/767455>,
+        <https://example.org/traffic/id/sensor/767541>,
+        <https://example.org/traffic/id/sensor/767554>,
+        <https://example.org/traffic/id/sensor/767573>,
+        <https://example.org/traffic/id/sensor/767585>,
+        <https://example.org/traffic/id/sensor/767620>,
+        <https://example.org/traffic/id/sensor/769346>,
+        <https://example.org/traffic/id/sensor/769359>,
+        <https://example.org/traffic/id/sensor/769443>,
+        <https://example.org/traffic/id/sensor/769444>,
+        <https://example.org/traffic/id/sensor/769467>,
+        <https://example.org/traffic/id/sensor/773906>,
+        <https://example.org/traffic/id/sensor/773939>,
+        <https://example.org/traffic/id/sensor/773954>,
+        <https://example.org/traffic/id/sensor/773974>,
+        <https://example.org/traffic/id/sensor/773995>,
+        <https://example.org/traffic/id/sensor/774011>,
+        <https://example.org/traffic/id/sensor/774067>,
+        <https://example.org/traffic/id/sensor/774204> .
+
+<https://example.org/traffic/id/sensor/767541> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/767494>,
+        <https://example.org/traffic/id/sensor/767509>,
+        <https://example.org/traffic/id/sensor/767523> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/716554>,
+        <https://example.org/traffic/id/sensor/717099>,
+        <https://example.org/traffic/id/sensor/717492>,
+        <https://example.org/traffic/id/sensor/717497>,
+        <https://example.org/traffic/id/sensor/717498>,
+        <https://example.org/traffic/id/sensor/717572>,
+        <https://example.org/traffic/id/sensor/717576>,
+        <https://example.org/traffic/id/sensor/717582>,
+        <https://example.org/traffic/id/sensor/717590>,
+        <https://example.org/traffic/id/sensor/717595>,
+        <https://example.org/traffic/id/sensor/718496>,
+        <https://example.org/traffic/id/sensor/718499>,
+        <https://example.org/traffic/id/sensor/767455>,
+        <https://example.org/traffic/id/sensor/767554>,
+        <https://example.org/traffic/id/sensor/767573>,
+        <https://example.org/traffic/id/sensor/767585>,
+        <https://example.org/traffic/id/sensor/767620>,
+        <https://example.org/traffic/id/sensor/769346>,
+        <https://example.org/traffic/id/sensor/769359>,
+        <https://example.org/traffic/id/sensor/769443>,
+        <https://example.org/traffic/id/sensor/769444>,
+        <https://example.org/traffic/id/sensor/769467>,
+        <https://example.org/traffic/id/sensor/773906>,
+        <https://example.org/traffic/id/sensor/773939>,
+        <https://example.org/traffic/id/sensor/773954>,
+        <https://example.org/traffic/id/sensor/773974>,
+        <https://example.org/traffic/id/sensor/773995>,
+        <https://example.org/traffic/id/sensor/774011>,
+        <https://example.org/traffic/id/sensor/774067>,
+        <https://example.org/traffic/id/sensor/774204> .
+
+<https://example.org/traffic/id/sensor/767573> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716951>,
+        <https://example.org/traffic/id/sensor/716953>,
+        <https://example.org/traffic/id/sensor/718371>,
+        <https://example.org/traffic/id/sensor/767494>,
+        <https://example.org/traffic/id/sensor/767509>,
+        <https://example.org/traffic/id/sensor/767523>,
+        <https://example.org/traffic/id/sensor/767541>,
+        <https://example.org/traffic/id/sensor/767554> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/716554>,
+        <https://example.org/traffic/id/sensor/717099>,
+        <https://example.org/traffic/id/sensor/717492>,
+        <https://example.org/traffic/id/sensor/717497>,
+        <https://example.org/traffic/id/sensor/717498>,
+        <https://example.org/traffic/id/sensor/717572>,
+        <https://example.org/traffic/id/sensor/717576>,
+        <https://example.org/traffic/id/sensor/717582>,
+        <https://example.org/traffic/id/sensor/717590>,
+        <https://example.org/traffic/id/sensor/718496>,
+        <https://example.org/traffic/id/sensor/718499>,
+        <https://example.org/traffic/id/sensor/767455>,
+        <https://example.org/traffic/id/sensor/767585>,
+        <https://example.org/traffic/id/sensor/767620>,
+        <https://example.org/traffic/id/sensor/769346>,
+        <https://example.org/traffic/id/sensor/769359>,
+        <https://example.org/traffic/id/sensor/769443>,
+        <https://example.org/traffic/id/sensor/769444>,
+        <https://example.org/traffic/id/sensor/769467>,
+        <https://example.org/traffic/id/sensor/773906>,
+        <https://example.org/traffic/id/sensor/773939>,
+        <https://example.org/traffic/id/sensor/773954>,
+        <https://example.org/traffic/id/sensor/773974>,
+        <https://example.org/traffic/id/sensor/774067>,
+        <https://example.org/traffic/id/sensor/774204> .
+
+<https://example.org/traffic/id/sensor/773954> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716554>,
+        <https://example.org/traffic/id/sensor/716951>,
+        <https://example.org/traffic/id/sensor/716953>,
+        <https://example.org/traffic/id/sensor/717099>,
+        <https://example.org/traffic/id/sensor/717582>,
+        <https://example.org/traffic/id/sensor/717590>,
+        <https://example.org/traffic/id/sensor/718076>,
+        <https://example.org/traffic/id/sensor/718371>,
+        <https://example.org/traffic/id/sensor/761599>,
+        <https://example.org/traffic/id/sensor/767455>,
+        <https://example.org/traffic/id/sensor/767494>,
+        <https://example.org/traffic/id/sensor/767509>,
+        <https://example.org/traffic/id/sensor/767523>,
+        <https://example.org/traffic/id/sensor/767541>,
+        <https://example.org/traffic/id/sensor/767554>,
+        <https://example.org/traffic/id/sensor/767573>,
+        <https://example.org/traffic/id/sensor/767620>,
+        <https://example.org/traffic/id/sensor/773975>,
+        <https://example.org/traffic/id/sensor/774067> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717492>,
+        <https://example.org/traffic/id/sensor/717497>,
+        <https://example.org/traffic/id/sensor/717498>,
+        <https://example.org/traffic/id/sensor/717572>,
+        <https://example.org/traffic/id/sensor/718496>,
+        <https://example.org/traffic/id/sensor/718499>,
+        <https://example.org/traffic/id/sensor/769346>,
+        <https://example.org/traffic/id/sensor/769359>,
+        <https://example.org/traffic/id/sensor/769443>,
+        <https://example.org/traffic/id/sensor/769444>,
+        <https://example.org/traffic/id/sensor/769467>,
+        <https://example.org/traffic/id/sensor/773906>,
+        <https://example.org/traffic/id/sensor/773939>,
+        <https://example.org/traffic/id/sensor/774204> .
+
+<https://example.org/traffic/id/sensor/774067> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716554>,
+        <https://example.org/traffic/id/sensor/716951>,
+        <https://example.org/traffic/id/sensor/716953>,
+        <https://example.org/traffic/id/sensor/717099>,
+        <https://example.org/traffic/id/sensor/717582>,
+        <https://example.org/traffic/id/sensor/717590>,
+        <https://example.org/traffic/id/sensor/718076>,
+        <https://example.org/traffic/id/sensor/718371>,
+        <https://example.org/traffic/id/sensor/767455>,
+        <https://example.org/traffic/id/sensor/767494>,
+        <https://example.org/traffic/id/sensor/767509>,
+        <https://example.org/traffic/id/sensor/767523>,
+        <https://example.org/traffic/id/sensor/767541>,
+        <https://example.org/traffic/id/sensor/767554>,
+        <https://example.org/traffic/id/sensor/767573>,
+        <https://example.org/traffic/id/sensor/767620>,
+        <https://example.org/traffic/id/sensor/773975> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717492>,
+        <https://example.org/traffic/id/sensor/717497>,
+        <https://example.org/traffic/id/sensor/717498>,
+        <https://example.org/traffic/id/sensor/717572>,
+        <https://example.org/traffic/id/sensor/717576>,
+        <https://example.org/traffic/id/sensor/718496>,
+        <https://example.org/traffic/id/sensor/718499>,
+        <https://example.org/traffic/id/sensor/769346>,
+        <https://example.org/traffic/id/sensor/769359>,
+        <https://example.org/traffic/id/sensor/769443>,
+        <https://example.org/traffic/id/sensor/769444>,
+        <https://example.org/traffic/id/sensor/769467>,
+        <https://example.org/traffic/id/sensor/773906>,
+        <https://example.org/traffic/id/sensor/773939>,
+        <https://example.org/traffic/id/sensor/773954>,
+        <https://example.org/traffic/id/sensor/774204> .
+
+<https://example.org/traffic/id/sensor/774204> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716554>,
+        <https://example.org/traffic/id/sensor/716951>,
+        <https://example.org/traffic/id/sensor/716953>,
+        <https://example.org/traffic/id/sensor/717099>,
+        <https://example.org/traffic/id/sensor/717572>,
+        <https://example.org/traffic/id/sensor/717576>,
+        <https://example.org/traffic/id/sensor/717582>,
+        <https://example.org/traffic/id/sensor/717590>,
+        <https://example.org/traffic/id/sensor/718076>,
+        <https://example.org/traffic/id/sensor/718371>,
+        <https://example.org/traffic/id/sensor/718499>,
+        <https://example.org/traffic/id/sensor/761599>,
+        <https://example.org/traffic/id/sensor/767455>,
+        <https://example.org/traffic/id/sensor/767494>,
+        <https://example.org/traffic/id/sensor/767509>,
+        <https://example.org/traffic/id/sensor/767523>,
+        <https://example.org/traffic/id/sensor/767541>,
+        <https://example.org/traffic/id/sensor/767554>,
+        <https://example.org/traffic/id/sensor/767573>,
+        <https://example.org/traffic/id/sensor/767620>,
+        <https://example.org/traffic/id/sensor/773906>,
+        <https://example.org/traffic/id/sensor/773954>,
+        <https://example.org/traffic/id/sensor/773975>,
+        <https://example.org/traffic/id/sensor/774067> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717492>,
+        <https://example.org/traffic/id/sensor/717497>,
+        <https://example.org/traffic/id/sensor/717498>,
+        <https://example.org/traffic/id/sensor/769346>,
+        <https://example.org/traffic/id/sensor/769359>,
+        <https://example.org/traffic/id/sensor/769443>,
+        <https://example.org/traffic/id/sensor/769444>,
+        <https://example.org/traffic/id/sensor/769467>,
+        <https://example.org/traffic/id/sensor/773939> .
+
+<https://example.org/traffic/id/sensor/717497> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716554>,
+        <https://example.org/traffic/id/sensor/716951>,
+        <https://example.org/traffic/id/sensor/716953>,
+        <https://example.org/traffic/id/sensor/717099>,
+        <https://example.org/traffic/id/sensor/717571>,
+        <https://example.org/traffic/id/sensor/717572>,
+        <https://example.org/traffic/id/sensor/717576>,
+        <https://example.org/traffic/id/sensor/717582>,
+        <https://example.org/traffic/id/sensor/717590>,
+        <https://example.org/traffic/id/sensor/718076>,
+        <https://example.org/traffic/id/sensor/718371>,
+        <https://example.org/traffic/id/sensor/718496>,
+        <https://example.org/traffic/id/sensor/718499>,
+        <https://example.org/traffic/id/sensor/761599>,
+        <https://example.org/traffic/id/sensor/767455>,
+        <https://example.org/traffic/id/sensor/767494>,
+        <https://example.org/traffic/id/sensor/767509>,
+        <https://example.org/traffic/id/sensor/767523>,
+        <https://example.org/traffic/id/sensor/767541>,
+        <https://example.org/traffic/id/sensor/767554>,
+        <https://example.org/traffic/id/sensor/767573>,
+        <https://example.org/traffic/id/sensor/767620>,
+        <https://example.org/traffic/id/sensor/769346>,
+        <https://example.org/traffic/id/sensor/769467>,
+        <https://example.org/traffic/id/sensor/773906>,
+        <https://example.org/traffic/id/sensor/773939>,
+        <https://example.org/traffic/id/sensor/773954>,
+        <https://example.org/traffic/id/sensor/773975>,
+        <https://example.org/traffic/id/sensor/774067>,
+        <https://example.org/traffic/id/sensor/774204> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717498>,
+        <https://example.org/traffic/id/sensor/769359>,
+        <https://example.org/traffic/id/sensor/769443>,
+        <https://example.org/traffic/id/sensor/769444> .
+
+<https://example.org/traffic/id/sensor/717498> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716554>,
+        <https://example.org/traffic/id/sensor/716951>,
+        <https://example.org/traffic/id/sensor/716953>,
+        <https://example.org/traffic/id/sensor/717099>,
+        <https://example.org/traffic/id/sensor/717497>,
+        <https://example.org/traffic/id/sensor/717571>,
+        <https://example.org/traffic/id/sensor/717572>,
+        <https://example.org/traffic/id/sensor/717576>,
+        <https://example.org/traffic/id/sensor/717582>,
+        <https://example.org/traffic/id/sensor/717590>,
+        <https://example.org/traffic/id/sensor/718076>,
+        <https://example.org/traffic/id/sensor/718371>,
+        <https://example.org/traffic/id/sensor/718496>,
+        <https://example.org/traffic/id/sensor/718499>,
+        <https://example.org/traffic/id/sensor/761599>,
+        <https://example.org/traffic/id/sensor/767455>,
+        <https://example.org/traffic/id/sensor/767494>,
+        <https://example.org/traffic/id/sensor/767509>,
+        <https://example.org/traffic/id/sensor/767523>,
+        <https://example.org/traffic/id/sensor/767541>,
+        <https://example.org/traffic/id/sensor/767554>,
+        <https://example.org/traffic/id/sensor/767573>,
+        <https://example.org/traffic/id/sensor/767620>,
+        <https://example.org/traffic/id/sensor/769346>,
+        <https://example.org/traffic/id/sensor/769359>,
+        <https://example.org/traffic/id/sensor/769467>,
+        <https://example.org/traffic/id/sensor/773906>,
+        <https://example.org/traffic/id/sensor/773939>,
+        <https://example.org/traffic/id/sensor/773954>,
+        <https://example.org/traffic/id/sensor/773975>,
+        <https://example.org/traffic/id/sensor/774067>,
+        <https://example.org/traffic/id/sensor/774204> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/769443>,
+        <https://example.org/traffic/id/sensor/769444> .
+
+<https://example.org/traffic/id/sensor/717572> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716554>,
+        <https://example.org/traffic/id/sensor/716951>,
+        <https://example.org/traffic/id/sensor/716953>,
+        <https://example.org/traffic/id/sensor/717099>,
+        <https://example.org/traffic/id/sensor/717576>,
+        <https://example.org/traffic/id/sensor/717582>,
+        <https://example.org/traffic/id/sensor/717590>,
+        <https://example.org/traffic/id/sensor/718076>,
+        <https://example.org/traffic/id/sensor/718371>,
+        <https://example.org/traffic/id/sensor/718499>,
+        <https://example.org/traffic/id/sensor/761599>,
+        <https://example.org/traffic/id/sensor/767455>,
+        <https://example.org/traffic/id/sensor/767494>,
+        <https://example.org/traffic/id/sensor/767509>,
+        <https://example.org/traffic/id/sensor/767523>,
+        <https://example.org/traffic/id/sensor/767541>,
+        <https://example.org/traffic/id/sensor/767554>,
+        <https://example.org/traffic/id/sensor/767573>,
+        <https://example.org/traffic/id/sensor/767620>,
+        <https://example.org/traffic/id/sensor/773906>,
+        <https://example.org/traffic/id/sensor/773954>,
+        <https://example.org/traffic/id/sensor/773975>,
+        <https://example.org/traffic/id/sensor/774067> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717492>,
+        <https://example.org/traffic/id/sensor/717497>,
+        <https://example.org/traffic/id/sensor/717498>,
+        <https://example.org/traffic/id/sensor/718496>,
+        <https://example.org/traffic/id/sensor/769346>,
+        <https://example.org/traffic/id/sensor/769359>,
+        <https://example.org/traffic/id/sensor/769443>,
+        <https://example.org/traffic/id/sensor/769444>,
+        <https://example.org/traffic/id/sensor/769467>,
+        <https://example.org/traffic/id/sensor/773939>,
+        <https://example.org/traffic/id/sensor/774204> .
+
+<https://example.org/traffic/id/sensor/718499> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716554>,
+        <https://example.org/traffic/id/sensor/716951>,
+        <https://example.org/traffic/id/sensor/716953>,
+        <https://example.org/traffic/id/sensor/717099>,
+        <https://example.org/traffic/id/sensor/717576>,
+        <https://example.org/traffic/id/sensor/717582>,
+        <https://example.org/traffic/id/sensor/717590>,
+        <https://example.org/traffic/id/sensor/718076>,
+        <https://example.org/traffic/id/sensor/718371>,
+        <https://example.org/traffic/id/sensor/761599>,
+        <https://example.org/traffic/id/sensor/767455>,
+        <https://example.org/traffic/id/sensor/767494>,
+        <https://example.org/traffic/id/sensor/767509>,
+        <https://example.org/traffic/id/sensor/767523>,
+        <https://example.org/traffic/id/sensor/767541>,
+        <https://example.org/traffic/id/sensor/767554>,
+        <https://example.org/traffic/id/sensor/767573>,
+        <https://example.org/traffic/id/sensor/767620>,
+        <https://example.org/traffic/id/sensor/773906>,
+        <https://example.org/traffic/id/sensor/773954>,
+        <https://example.org/traffic/id/sensor/773975>,
+        <https://example.org/traffic/id/sensor/774067> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717492>,
+        <https://example.org/traffic/id/sensor/717497>,
+        <https://example.org/traffic/id/sensor/717498>,
+        <https://example.org/traffic/id/sensor/717572>,
+        <https://example.org/traffic/id/sensor/718496>,
+        <https://example.org/traffic/id/sensor/769346>,
+        <https://example.org/traffic/id/sensor/769359>,
+        <https://example.org/traffic/id/sensor/769443>,
+        <https://example.org/traffic/id/sensor/769444>,
+        <https://example.org/traffic/id/sensor/769467>,
+        <https://example.org/traffic/id/sensor/773939>,
+        <https://example.org/traffic/id/sensor/774204> .
+
+<https://example.org/traffic/id/sensor/769346> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716554>,
+        <https://example.org/traffic/id/sensor/716951>,
+        <https://example.org/traffic/id/sensor/716953>,
+        <https://example.org/traffic/id/sensor/717099>,
+        <https://example.org/traffic/id/sensor/717571>,
+        <https://example.org/traffic/id/sensor/717572>,
+        <https://example.org/traffic/id/sensor/717576>,
+        <https://example.org/traffic/id/sensor/717582>,
+        <https://example.org/traffic/id/sensor/717590>,
+        <https://example.org/traffic/id/sensor/718076>,
+        <https://example.org/traffic/id/sensor/718371>,
+        <https://example.org/traffic/id/sensor/718496>,
+        <https://example.org/traffic/id/sensor/718499>,
+        <https://example.org/traffic/id/sensor/761599>,
+        <https://example.org/traffic/id/sensor/767455>,
+        <https://example.org/traffic/id/sensor/767494>,
+        <https://example.org/traffic/id/sensor/767509>,
+        <https://example.org/traffic/id/sensor/767523>,
+        <https://example.org/traffic/id/sensor/767541>,
+        <https://example.org/traffic/id/sensor/767554>,
+        <https://example.org/traffic/id/sensor/767573>,
+        <https://example.org/traffic/id/sensor/767620>,
+        <https://example.org/traffic/id/sensor/769467>,
+        <https://example.org/traffic/id/sensor/773906>,
+        <https://example.org/traffic/id/sensor/773939>,
+        <https://example.org/traffic/id/sensor/773954>,
+        <https://example.org/traffic/id/sensor/773975>,
+        <https://example.org/traffic/id/sensor/774067>,
+        <https://example.org/traffic/id/sensor/774204> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717497>,
+        <https://example.org/traffic/id/sensor/717498>,
+        <https://example.org/traffic/id/sensor/769359>,
+        <https://example.org/traffic/id/sensor/769443>,
+        <https://example.org/traffic/id/sensor/769444> .
+
+<https://example.org/traffic/id/sensor/769359> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716554>,
+        <https://example.org/traffic/id/sensor/716951>,
+        <https://example.org/traffic/id/sensor/716953>,
+        <https://example.org/traffic/id/sensor/717099>,
+        <https://example.org/traffic/id/sensor/717497>,
+        <https://example.org/traffic/id/sensor/717571>,
+        <https://example.org/traffic/id/sensor/717572>,
+        <https://example.org/traffic/id/sensor/717576>,
+        <https://example.org/traffic/id/sensor/717582>,
+        <https://example.org/traffic/id/sensor/717590>,
+        <https://example.org/traffic/id/sensor/718076>,
+        <https://example.org/traffic/id/sensor/718371>,
+        <https://example.org/traffic/id/sensor/718496>,
+        <https://example.org/traffic/id/sensor/718499>,
+        <https://example.org/traffic/id/sensor/761599>,
+        <https://example.org/traffic/id/sensor/767455>,
+        <https://example.org/traffic/id/sensor/767494>,
+        <https://example.org/traffic/id/sensor/767509>,
+        <https://example.org/traffic/id/sensor/767523>,
+        <https://example.org/traffic/id/sensor/767541>,
+        <https://example.org/traffic/id/sensor/767554>,
+        <https://example.org/traffic/id/sensor/767573>,
+        <https://example.org/traffic/id/sensor/767620>,
+        <https://example.org/traffic/id/sensor/769346>,
+        <https://example.org/traffic/id/sensor/769467>,
+        <https://example.org/traffic/id/sensor/773906>,
+        <https://example.org/traffic/id/sensor/773939>,
+        <https://example.org/traffic/id/sensor/773954>,
+        <https://example.org/traffic/id/sensor/773975>,
+        <https://example.org/traffic/id/sensor/774067>,
+        <https://example.org/traffic/id/sensor/774204> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717498>,
+        <https://example.org/traffic/id/sensor/769443>,
+        <https://example.org/traffic/id/sensor/769444> .
+
+<https://example.org/traffic/id/sensor/769443> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716554>,
+        <https://example.org/traffic/id/sensor/716951>,
+        <https://example.org/traffic/id/sensor/716953>,
+        <https://example.org/traffic/id/sensor/717099>,
+        <https://example.org/traffic/id/sensor/717497>,
+        <https://example.org/traffic/id/sensor/717498>,
+        <https://example.org/traffic/id/sensor/717571>,
+        <https://example.org/traffic/id/sensor/717572>,
+        <https://example.org/traffic/id/sensor/717576>,
+        <https://example.org/traffic/id/sensor/717582>,
+        <https://example.org/traffic/id/sensor/717590>,
+        <https://example.org/traffic/id/sensor/718076>,
+        <https://example.org/traffic/id/sensor/718371>,
+        <https://example.org/traffic/id/sensor/718496>,
+        <https://example.org/traffic/id/sensor/718499>,
+        <https://example.org/traffic/id/sensor/761599>,
+        <https://example.org/traffic/id/sensor/767455>,
+        <https://example.org/traffic/id/sensor/767494>,
+        <https://example.org/traffic/id/sensor/767509>,
+        <https://example.org/traffic/id/sensor/767523>,
+        <https://example.org/traffic/id/sensor/767541>,
+        <https://example.org/traffic/id/sensor/767554>,
+        <https://example.org/traffic/id/sensor/767573>,
+        <https://example.org/traffic/id/sensor/767620>,
+        <https://example.org/traffic/id/sensor/769346>,
+        <https://example.org/traffic/id/sensor/769359>,
+        <https://example.org/traffic/id/sensor/769467>,
+        <https://example.org/traffic/id/sensor/773906>,
+        <https://example.org/traffic/id/sensor/773939>,
+        <https://example.org/traffic/id/sensor/773954>,
+        <https://example.org/traffic/id/sensor/773975>,
+        <https://example.org/traffic/id/sensor/774067>,
+        <https://example.org/traffic/id/sensor/774204> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/769444> .
+
+<https://example.org/traffic/id/sensor/769444> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716554>,
+        <https://example.org/traffic/id/sensor/716951>,
+        <https://example.org/traffic/id/sensor/716953>,
+        <https://example.org/traffic/id/sensor/717099>,
+        <https://example.org/traffic/id/sensor/717497>,
+        <https://example.org/traffic/id/sensor/717498>,
+        <https://example.org/traffic/id/sensor/717571>,
+        <https://example.org/traffic/id/sensor/717572>,
+        <https://example.org/traffic/id/sensor/717576>,
+        <https://example.org/traffic/id/sensor/717582>,
+        <https://example.org/traffic/id/sensor/717590>,
+        <https://example.org/traffic/id/sensor/718076>,
+        <https://example.org/traffic/id/sensor/718371>,
+        <https://example.org/traffic/id/sensor/718496>,
+        <https://example.org/traffic/id/sensor/718499>,
+        <https://example.org/traffic/id/sensor/761599>,
+        <https://example.org/traffic/id/sensor/767455>,
+        <https://example.org/traffic/id/sensor/767494>,
+        <https://example.org/traffic/id/sensor/767509>,
+        <https://example.org/traffic/id/sensor/767523>,
+        <https://example.org/traffic/id/sensor/767541>,
+        <https://example.org/traffic/id/sensor/767554>,
+        <https://example.org/traffic/id/sensor/767573>,
+        <https://example.org/traffic/id/sensor/767620>,
+        <https://example.org/traffic/id/sensor/769346>,
+        <https://example.org/traffic/id/sensor/769359>,
+        <https://example.org/traffic/id/sensor/769443>,
+        <https://example.org/traffic/id/sensor/769467>,
+        <https://example.org/traffic/id/sensor/773906>,
+        <https://example.org/traffic/id/sensor/773939>,
+        <https://example.org/traffic/id/sensor/773954>,
+        <https://example.org/traffic/id/sensor/773975>,
+        <https://example.org/traffic/id/sensor/774067>,
+        <https://example.org/traffic/id/sensor/774204> .
+
+<https://example.org/traffic/id/sensor/769467> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716554>,
+        <https://example.org/traffic/id/sensor/716951>,
+        <https://example.org/traffic/id/sensor/716953>,
+        <https://example.org/traffic/id/sensor/717099>,
+        <https://example.org/traffic/id/sensor/717571>,
+        <https://example.org/traffic/id/sensor/717572>,
+        <https://example.org/traffic/id/sensor/717576>,
+        <https://example.org/traffic/id/sensor/717582>,
+        <https://example.org/traffic/id/sensor/717590>,
+        <https://example.org/traffic/id/sensor/718076>,
+        <https://example.org/traffic/id/sensor/718371>,
+        <https://example.org/traffic/id/sensor/718496>,
+        <https://example.org/traffic/id/sensor/718499>,
+        <https://example.org/traffic/id/sensor/761599>,
+        <https://example.org/traffic/id/sensor/767455>,
+        <https://example.org/traffic/id/sensor/767494>,
+        <https://example.org/traffic/id/sensor/767509>,
+        <https://example.org/traffic/id/sensor/767523>,
+        <https://example.org/traffic/id/sensor/767541>,
+        <https://example.org/traffic/id/sensor/767554>,
+        <https://example.org/traffic/id/sensor/767573>,
+        <https://example.org/traffic/id/sensor/767620>,
+        <https://example.org/traffic/id/sensor/773906>,
+        <https://example.org/traffic/id/sensor/773939>,
+        <https://example.org/traffic/id/sensor/773954>,
+        <https://example.org/traffic/id/sensor/773975>,
+        <https://example.org/traffic/id/sensor/774067>,
+        <https://example.org/traffic/id/sensor/774204> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717497>,
+        <https://example.org/traffic/id/sensor/717498>,
+        <https://example.org/traffic/id/sensor/769346>,
+        <https://example.org/traffic/id/sensor/769359>,
+        <https://example.org/traffic/id/sensor/769443>,
+        <https://example.org/traffic/id/sensor/769444> .
+
+<https://example.org/traffic/id/sensor/773906> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716554>,
+        <https://example.org/traffic/id/sensor/716951>,
+        <https://example.org/traffic/id/sensor/716953>,
+        <https://example.org/traffic/id/sensor/717099>,
+        <https://example.org/traffic/id/sensor/717576>,
+        <https://example.org/traffic/id/sensor/717582>,
+        <https://example.org/traffic/id/sensor/717590>,
+        <https://example.org/traffic/id/sensor/718076>,
+        <https://example.org/traffic/id/sensor/718371>,
+        <https://example.org/traffic/id/sensor/761599>,
+        <https://example.org/traffic/id/sensor/767455>,
+        <https://example.org/traffic/id/sensor/767494>,
+        <https://example.org/traffic/id/sensor/767509>,
+        <https://example.org/traffic/id/sensor/767523>,
+        <https://example.org/traffic/id/sensor/767541>,
+        <https://example.org/traffic/id/sensor/767554>,
+        <https://example.org/traffic/id/sensor/767573>,
+        <https://example.org/traffic/id/sensor/767620>,
+        <https://example.org/traffic/id/sensor/773954>,
+        <https://example.org/traffic/id/sensor/773975>,
+        <https://example.org/traffic/id/sensor/774067> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717492>,
+        <https://example.org/traffic/id/sensor/717497>,
+        <https://example.org/traffic/id/sensor/717498>,
+        <https://example.org/traffic/id/sensor/717572>,
+        <https://example.org/traffic/id/sensor/718496>,
+        <https://example.org/traffic/id/sensor/718499>,
+        <https://example.org/traffic/id/sensor/769346>,
+        <https://example.org/traffic/id/sensor/769359>,
+        <https://example.org/traffic/id/sensor/769443>,
+        <https://example.org/traffic/id/sensor/769444>,
+        <https://example.org/traffic/id/sensor/769467>,
+        <https://example.org/traffic/id/sensor/773939>,
+        <https://example.org/traffic/id/sensor/774204> .
+
+<https://example.org/traffic/id/sensor/773939> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716554>,
+        <https://example.org/traffic/id/sensor/716951>,
+        <https://example.org/traffic/id/sensor/716953>,
+        <https://example.org/traffic/id/sensor/717099>,
+        <https://example.org/traffic/id/sensor/717571>,
+        <https://example.org/traffic/id/sensor/717572>,
+        <https://example.org/traffic/id/sensor/717576>,
+        <https://example.org/traffic/id/sensor/717582>,
+        <https://example.org/traffic/id/sensor/717590>,
+        <https://example.org/traffic/id/sensor/718076>,
+        <https://example.org/traffic/id/sensor/718371>,
+        <https://example.org/traffic/id/sensor/718496>,
+        <https://example.org/traffic/id/sensor/718499>,
+        <https://example.org/traffic/id/sensor/761599>,
+        <https://example.org/traffic/id/sensor/767455>,
+        <https://example.org/traffic/id/sensor/767494>,
+        <https://example.org/traffic/id/sensor/767509>,
+        <https://example.org/traffic/id/sensor/767523>,
+        <https://example.org/traffic/id/sensor/767541>,
+        <https://example.org/traffic/id/sensor/767554>,
+        <https://example.org/traffic/id/sensor/767573>,
+        <https://example.org/traffic/id/sensor/767620>,
+        <https://example.org/traffic/id/sensor/773906>,
+        <https://example.org/traffic/id/sensor/773954>,
+        <https://example.org/traffic/id/sensor/773975>,
+        <https://example.org/traffic/id/sensor/774067>,
+        <https://example.org/traffic/id/sensor/774204> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/717492>,
+        <https://example.org/traffic/id/sensor/717497>,
+        <https://example.org/traffic/id/sensor/717498>,
+        <https://example.org/traffic/id/sensor/769346>,
+        <https://example.org/traffic/id/sensor/769359>,
+        <https://example.org/traffic/id/sensor/769443>,
+        <https://example.org/traffic/id/sensor/769444>,
+        <https://example.org/traffic/id/sensor/769467> .
+
+<https://example.org/traffic/id/sensor/767554> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716951>,
+        <https://example.org/traffic/id/sensor/716953>,
+        <https://example.org/traffic/id/sensor/718371>,
+        <https://example.org/traffic/id/sensor/767494>,
+        <https://example.org/traffic/id/sensor/767509>,
+        <https://example.org/traffic/id/sensor/767523>,
+        <https://example.org/traffic/id/sensor/767541> ;
+    tr:upstreamOf <https://example.org/traffic/id/sensor/716554>,
+        <https://example.org/traffic/id/sensor/717099>,
+        <https://example.org/traffic/id/sensor/717492>,
+        <https://example.org/traffic/id/sensor/717497>,
+        <https://example.org/traffic/id/sensor/717498>,
+        <https://example.org/traffic/id/sensor/717572>,
+        <https://example.org/traffic/id/sensor/717576>,
+        <https://example.org/traffic/id/sensor/717582>,
+        <https://example.org/traffic/id/sensor/717590>,
+        <https://example.org/traffic/id/sensor/717595>,
+        <https://example.org/traffic/id/sensor/718496>,
+        <https://example.org/traffic/id/sensor/718499>,
+        <https://example.org/traffic/id/sensor/767455>,
+        <https://example.org/traffic/id/sensor/767573>,
+        <https://example.org/traffic/id/sensor/767585>,
+        <https://example.org/traffic/id/sensor/767620>,
+        <https://example.org/traffic/id/sensor/769346>,
+        <https://example.org/traffic/id/sensor/769359>,
+        <https://example.org/traffic/id/sensor/769443>,
+        <https://example.org/traffic/id/sensor/769444>,
+        <https://example.org/traffic/id/sensor/769467>,
+        <https://example.org/traffic/id/sensor/773906>,
+        <https://example.org/traffic/id/sensor/773939>,
+        <https://example.org/traffic/id/sensor/773954>,
+        <https://example.org/traffic/id/sensor/773974>,
+        <https://example.org/traffic/id/sensor/773995>,
+        <https://example.org/traffic/id/sensor/774011>,
+        <https://example.org/traffic/id/sensor/774067>,
+        <https://example.org/traffic/id/sensor/774204> .
+
+<https://example.org/traffic/id/sensor/717492> a sosa:Sensor ;
+    tr:downstreamOf <https://example.org/traffic/id/sensor/716554>,
+        <https://example.org/traffic/id/sensor/716951>,
+        <https://example.org/traffic/id/sensor/716953>,
+        <https://example.org/traffic/id/sensor/717099>,
+        <https://example.org/traffic/id/sensor/717483>,
+        <https://example.org/traffic/id/sensor/717491>,
+        <https://example.org/traffic/id/sensor/717571>,
+        <https://example.org/traffic/id/sensor/717572>,
+        <https://example.org/traffic/id/sensor/717576>,
+        <https://example.org/traffic/id/sensor/717582>,
+        <https://example.org/traffic/id/sensor/717590>,
+        <https://example.org/traffic/id/sensor/718076>,
+        <https://example.org/traffic/id/sensor/718141>,
+        <https://example.org/traffic/id/sensor/718371>,
+        <https://example.org/traffic/id/sensor/718496>,
+        <https://example.org/traffic/id/sensor/718499>,
+        <https://example.org/traffic/id/sensor/761599>,
+        <https://example.org/traffic/id/sensor/764760>,
+        <https://example.org/traffic/id/sensor/764858>,
+        <https://example.org/traffic/id/sensor/764949>,
+        <https://example.org/traffic/id/sensor/765176>,
+        <https://example.org/traffic/id/sensor/767455>,
+        <https://example.org/traffic/id/sensor/767494>,
+        <https://example.org/traffic/id/sensor/767509>,
+        <https://example.org/traffic/id/sensor/767523>,
+        <https://example.org/traffic/id/sensor/767541>,
+        <https://example.org/traffic/id/sensor/767554>,
+        <https://example.org/traffic/id/sensor/767573>,
+        <https://example.org/traffic/id/sensor/767620>,
+        <https://example.org/traffic/id/sensor/769402>,
+        <https://example.org/traffic/id/sensor/769418>,
+        <https://example.org/traffic/id/sensor/773906>,
+        <https://example.org/traffic/id/sensor/773939>,
+        <https://example.org/traffic/id/sensor/773954>,
+        <https://example.org/traffic/id/sensor/773975>,
+        <https://example.org/traffic/id/sensor/774067>,
+        <https://example.org/traffic/id/sensor/774204> .
+

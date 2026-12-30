@@ -1,0 +1,43 @@
+{
+ "name": "stgnn_nograph",
+ "n_params": 131100,
+ "epochs": 5,
+ "resumed_from": 2,
+ "batch_size": 64,
+ "lr": 0.0015,
+ "seed": 42,
+ "device": "cpu",
+ "best_val_mae": 2.9941,
+ "log": [
+  {
+   "epoch": 1,
+   "train_mae": 4.2623,
+   "val_mae": 3.4236,
+   "seconds": 220.4
+  },
+  {
+   "epoch": 2,
+   "train_mae": 3.3572,
+   "val_mae": 3.103,
+   "seconds": 221.2
+  },
+  {
+   "epoch": 3,
+   "train_mae": 3.1595,
+   "val_mae": 3.0482,
+   "seconds": 146.9
+  },
+  {
+   "epoch": 4,
+   "train_mae": 3.0665,
+   "val_mae": 3.0178,
+   "seconds": 155.0
+  },
+  {
+   "epoch": 5,
+   "train_mae": 3.0143,
+   "val_mae": 2.9941,
+   "seconds": 156.4
+  }
+ ]
+}

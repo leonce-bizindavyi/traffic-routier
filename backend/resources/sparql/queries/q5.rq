@@ -1,0 +1,11 @@
+PREFIX tr: <https://example.org/traffic#>
+PREFIX sosa: <http://www.w3.org/ns/sosa/>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+# Quelles alertes sont soutenues à la fois par le GNN et par une règle, et par quelle congestion aval ?
+SELECT ?capteur ?horizon ?vitesse_predite ?aval_congestionne WHERE {
+    ?a a tr:CorroboratedAlert ; tr:horizonMinutes ?horizon ; tr:atSensor/tr:sensorId ?capteur ;
+       prov:wasDerivedFrom ?pc, ?hyp .
+    ?pc a tr:PredictedCongestion ; prov:wasDerivedFrom/tr:predictedSpeed ?vitesse_predite .
+    ?hyp a tr:PropagationHypothesis ; prov:wasDerivedFrom/tr:atSensor/tr:sensorId ?aval_congestionne .
+} ORDER BY ?horizon ?vitesse_predite LIMIT 100

@@ -1,0 +1,43 @@
+{
+ "name": "stgnn",
+ "n_params": 196984,
+ "epochs": 5,
+ "resumed_from": 2,
+ "batch_size": 64,
+ "lr": 0.0015,
+ "seed": 42,
+ "device": "cpu",
+ "best_val_mae": 2.8266,
+ "log": [
+  {
+   "epoch": 1,
+   "train_mae": 4.1961,
+   "val_mae": 3.2302,
+   "seconds": 452.9
+  },
+  {
+   "epoch": 2,
+   "train_mae": 3.2704,
+   "val_mae": 2.9943,
+   "seconds": 917.5
+  },
+  {
+   "epoch": 3,
+   "train_mae": 3.0701,
+   "val_mae": 2.8982,
+   "seconds": 922.6
+  },
+  {
+   "epoch": 4,
+   "train_mae": 2.9691,
+   "val_mae": 2.8538,
+   "seconds": 441.4
+  },
+  {
+   "epoch": 5,
+   "train_mae": 2.9052,
+   "val_mae": 2.8266,
+   "seconds": 302.3
+  }
+ ]
+}

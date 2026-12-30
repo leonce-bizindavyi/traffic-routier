@@ -1,0 +1,7 @@
+# Empêche Git de convertir les fins de ligne : c'est ce qui avait corrompu adj_mx.pkl
+*.pkl binary
+*.npz binary
+*.pt binary
+*.pdf binary
+*.png binary
+*.csv -text

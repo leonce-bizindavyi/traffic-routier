@@ -1,0 +1,15 @@
+PREFIX tr: <https://example.org/traffic#>
+PREFIX sosa: <http://www.w3.org/ns/sosa/>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+# R5 : R4 (réseau de neurones) et R3 (règle) d'accord sur un capteur => alerte corroborée
+CONSTRUCT {
+    ?alert a tr:CorroboratedAlert ; tr:atSensor ?s ; tr:atTime ?t ; tr:horizonMinutes ?h ;
+           prov:wasDerivedFrom ?pc, ?hyp ; tr:usedRule tr:R5 .
+}
+WHERE {
+    ?hyp a tr:PropagationHypothesis ; tr:atSensor ?s .
+    ?hyp tr:atSensor/^tr:atSensor ?pc .
+    ?pc a tr:PredictedCongestion ; tr:atTime ?t ; tr:horizonMinutes ?h .
+    BIND(IRI(REPLACE(STR(?pc), "/predicted-congestion/", "/alert/")) AS ?alert)
+}

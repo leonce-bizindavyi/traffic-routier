@@ -1,0 +1,15 @@
+PREFIX tr: <https://example.org/traffic#>
+PREFIX sosa: <http://www.w3.org/ns/sosa/>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+# R1 : vitesse observée sous le seuil => congestion observée
+CONSTRUCT {
+    ?ev a tr:CongestionEvent ; tr:atSensor ?s ; tr:atTime ?t ;
+        prov:wasDerivedFrom ?o ; tr:usedRule tr:R1 .
+}
+WHERE {
+    tr:policy tr:congestionThreshold ?threshold .
+    ?o a tr:SpeedObservation ; sosa:hasSimpleResult ?v ; sosa:madeBySensor ?s ; sosa:resultTime ?t .
+    FILTER(?v < ?threshold)
+    BIND(IRI(REPLACE(STR(?o), "/obs/", "/event/")) AS ?ev)
+}

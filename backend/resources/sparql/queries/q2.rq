@@ -1,0 +1,10 @@
+PREFIX tr: <https://example.org/traffic#>
+PREFIX sosa: <http://www.w3.org/ns/sosa/>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+# Quels capteurs ont le plus long tronçon en amont ? (fermeture transitive déduite par OWL RL)
+SELECT ?capteur (COUNT(DISTINCT ?up) AS ?amont_total) (COUNT(DISTINCT ?direct) AS ?amont_direct) WHERE {
+    ?s tr:sensorId ?capteur .
+    ?up tr:upstreamOf ?s .
+    OPTIONAL { ?direct tr:directlyUpstreamOf ?s }
+} GROUP BY ?capteur ORDER BY DESC(?amont_total) LIMIT 30

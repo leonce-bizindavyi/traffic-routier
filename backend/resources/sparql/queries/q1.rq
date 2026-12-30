@@ -1,0 +1,10 @@
+PREFIX tr: <https://example.org/traffic#>
+PREFIX sosa: <http://www.w3.org/ns/sosa/>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX geo: <http://www.opengis.net/ont/geosparql#>
+# Où sont les capteurs, et combien ont-ils de voisins routiers ?
+SELECT ?capteur ?position (COUNT(?v) AS ?voisins) WHERE {
+    ?s a sosa:Sensor ; tr:sensorId ?capteur ; geo:hasGeometry/geo:asWKT ?position .
+    OPTIONAL { ?s tr:connectedTo ?v }
+} GROUP BY ?capteur ?position ORDER BY DESC(?voisins) LIMIT 50

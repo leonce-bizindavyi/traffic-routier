@@ -1,0 +1,33 @@
+services:
+  backend:
+    build: ./backend
+    environment:
+      DJANGO_SETTINGS_MODULE: config.settings.prod
+      SECRET_KEY: ${SECRET_KEY:?Copiez .env.example vers .env et choisissez une clé}
+      ALLOWED_HOSTS: localhost,127.0.0.1,backend
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/api/v1/health/"]
+      interval: 15s
+      timeout: 10s
+      start_period: 60s
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        VITE_MAPBOX_TOKEN: ${VITE_MAPBOX_TOKEN:-}
+    ports:
+      - "8080:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+
+  # Optionnel : docker compose --profile fuseki up
+  fuseki:
+    image: stain/jena-fuseki:latest
+    profiles: [fuseki]
+    ports:
+      - "3030:3030"
+    environment:
+      ADMIN_PASSWORD: ${FUSEKI_PASSWORD:-changez-moi}
+      FUSEKI_DATASET_1: traffic

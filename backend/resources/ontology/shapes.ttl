@@ -1,0 +1,47 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix tr: <https://example.org/traffic#> .
+@prefix sosa: <http://www.w3.org/ns/sosa/> .
+@prefix geo: <http://www.opengis.net/ont/geosparql#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+tr:SensorShape a sh:NodeShape ; sh:targetClass tr:LoopDetector ;
+    sh:property [ sh:path tr:sensorId ; sh:datatype xsd:string ; sh:minCount 1 ; sh:maxCount 1 ;
+        sh:message "Un capteur a exactement un identifiant." ] ;
+    sh:property [ sh:path geo:hasGeometry ; sh:minCount 1 ; sh:maxCount 1 ;
+        sh:message "Un capteur a exactement une géométrie." ] ;
+    sh:property [ sh:path tr:latitude ; sh:datatype xsd:decimal ; sh:minCount 1 ;
+        sh:minInclusive 33.0 ; sh:maxInclusive 35.5 ;
+        sh:message "La latitude doit être dans la région de Los Angeles (33,0 à 35,5)." ] ;
+    sh:property [ sh:path tr:longitude ; sh:datatype xsd:decimal ; sh:minCount 1 ;
+        sh:minInclusive -119.5 ; sh:maxInclusive -117.0 ;
+        sh:message "La longitude doit être dans la région de Los Angeles (-119,5 à -117,0)." ] .
+
+tr:LinkShape a sh:NodeShape ; sh:targetClass tr:Link ;
+    sh:property [ sh:path tr:linkFrom ; sh:class tr:LoopDetector ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path tr:linkTo ; sh:class tr:LoopDetector ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path tr:weight ; sh:datatype xsd:decimal ; sh:minCount 1 ;
+        sh:minInclusive 0.0 ; sh:maxInclusive 1.0 ; sh:message "Le poids d'un lien est compris entre 0 et 1." ] ;
+    sh:property [ sh:path tr:distanceMeters ; sh:datatype xsd:decimal ; sh:minCount 1 ; sh:minExclusive 0.0 ] .
+
+tr:ObservationShape a sh:NodeShape ; sh:targetClass tr:SpeedObservation ;
+    sh:property [ sh:path sosa:madeBySensor ; sh:class tr:LoopDetector ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path sosa:resultTime ; sh:datatype xsd:dateTime ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path sosa:hasSimpleResult ; sh:datatype xsd:decimal ; sh:minCount 1 ; sh:maxCount 1 ;
+        sh:minExclusive 0.0 ; sh:maxInclusive 100.0 ;
+        sh:message "Une vitesse est strictement positive (0 = valeur manquante) et au plus 100 mph." ] .
+
+tr:PredictionShape a sh:NodeShape ; sh:targetClass tr:Prediction ;
+    sh:property [ sh:path tr:forSensor ; sh:class tr:LoopDetector ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path tr:horizonMinutes ; sh:in ( 15 30 60 ) ; sh:minCount 1 ;
+        sh:message "L'horizon est de 15, 30 ou 60 minutes." ] ;
+    sh:property [ sh:path tr:predictedSpeed ; sh:datatype xsd:decimal ; sh:minCount 1 ; sh:minInclusive 0.0 ; sh:maxInclusive 100.0 ] ;
+    sh:property [ sh:path prov:wasGeneratedBy ; sh:minCount 1 ;
+        sh:message "Toute prédiction doit indiquer l'entraînement dont elle provient." ] .
+
+tr:DerivedFactShape a sh:NodeShape ;
+    sh:targetClass tr:CongestionEvent, tr:PredictedCongestion, tr:PropagationHypothesis, tr:CorroboratedAlert ;
+    sh:property [ sh:path tr:atSensor ; sh:class tr:LoopDetector ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path prov:wasDerivedFrom ; sh:minCount 1 ;
+        sh:message "Tout fait déduit doit citer ses prémisses." ] ;
+    sh:property [ sh:path tr:usedRule ; sh:class tr:Rule ; sh:minCount 1 ] .

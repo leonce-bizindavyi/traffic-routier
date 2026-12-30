@@ -1,0 +1,10 @@
+PREFIX tr: <https://example.org/traffic#>
+PREFIX sosa: <http://www.w3.org/ns/sosa/>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+# Comment la vitesse moyenne du réseau a-t-elle évolué sur la dernière heure ?
+SELECT ?heure (AVG(?v) AS ?vitesse_moyenne) (MIN(?v) AS ?vitesse_min) (COUNT(?v) AS ?mesures) WHERE {
+    GRAPH <https://example.org/traffic/graph/observations> {
+        ?o sosa:resultTime ?heure ; sosa:hasSimpleResult ?v .
+    }
+} GROUP BY ?heure ORDER BY ?heure

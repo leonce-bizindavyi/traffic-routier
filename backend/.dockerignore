@@ -1,0 +1,7 @@
+env/
+**/__pycache__/
+data/raw/*.h5
+data/raw/*.bak
+data/processed/
+db.sqlite3
+.env

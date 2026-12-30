@@ -1,0 +1,16 @@
+PREFIX tr: <https://example.org/traffic#>
+PREFIX sosa: <http://www.w3.org/ns/sosa/>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+# R3 : capteur fluide directement en amont d'un capteur congestionné => remontée de file possible
+CONSTRUCT {
+    ?hyp a tr:PropagationHypothesis ; tr:atSensor ?up ; tr:atTime ?t ;
+         prov:wasDerivedFrom ?ev ; tr:usedRule tr:R3 .
+}
+WHERE {
+    tr:snapshot tr:atTime ?t .
+    ?ev a tr:CongestionEvent ; tr:atTime ?t ; tr:atSensor ?s .
+    ?up tr:directlyUpstreamOf ?s .
+    FILTER NOT EXISTS { ?own tr:atSensor ?up ; tr:atTime ?t ; a tr:CongestionEvent . }
+    BIND(IRI(CONCAT("https://example.org/traffic/id/hypothesis/", STRAFTER(STR(?up), "/sensor/"), "/", STRAFTER(STR(?ev), "/event/"))) AS ?hyp)
+}

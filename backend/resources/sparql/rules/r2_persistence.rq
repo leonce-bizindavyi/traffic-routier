@@ -1,0 +1,14 @@
+PREFIX tr: <https://example.org/traffic#>
+PREFIX sosa: <http://www.w3.org/ns/sosa/>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+# R2 : congestion à t et à t-15 min au même capteur => congestion installée
+CONSTRUCT {
+    ?now a tr:PersistentCongestion ; prov:wasDerivedFrom ?before ; tr:usedRule tr:R2 .
+}
+WHERE {
+    tr:snapshot tr:atTime ?t ; tr:previousTime ?t15 .
+    ?now tr:atTime ?t ; a tr:CongestionEvent .
+    ?now tr:atSensor/^tr:atSensor ?before .
+    ?before tr:atTime ?t15 .
+}
